@@ -1,0 +1,49 @@
+--- a/daemon/cups-browsed.c	2026-12-22 13:19:37.435251511 +0100
++++ b/daemon/cups-browsed.c	2026-12-22 13:19:37.473040081 +0100
+@@ -9842,6 +9842,31 @@
+ 
+ 
+ #ifdef HAVE_AVAHI
++// Some printers advertise IPPS but refuse every TLS handshake. Only report
++// this when the printer does answer without encryption, so that a printer
++// which is just off or asleep keeps its IPPS queue.
++static int
++printer_refuses_tls(const char *host,
++		    int port)
++{
++  http_t *http;
++
++  if ((http = httpConnectEncryptShortTimeout(host, port,
++					     HTTP_ENCRYPTION_ALWAYS)) != NULL)
++  {
++    httpClose(http);
++    return (0);
++  }
++  if ((http = httpConnectEncryptShortTimeout(host, port,
++					     HTTP_ENCRYPTION_NEVER)) != NULL)
++  {
++    httpClose(http);
++    return (1);
++  }
++  return (0);
++}
++
++
+ static void
+ resolve_callback(void* arg)
+ {
+@@ -9867,6 +9892,14 @@
+   if (name == NULL || type == NULL || domain == NULL)
+     return;
+ 
++  if (host_name && strcasestr(type, "_ipps") &&
++      printer_refuses_tls(host_name, port))
++  {
++    debug_printf("Avahi Resolver: Service '%s' of type '%s' in domain '%s' skipped, the printer refuses encrypted connections.\n",
++		 name, type, domain);
++    return;
++  }
++
+   // Get the interface name
+   if (!if_indextoname(interface, ifname))
+   {

@@ -1,0 +1,39 @@
+# ── NixOS ─────────────────────────────────────────────────────────────────────
+alias update='kiro-nixos-update'                 # update the whole system
+alias upd='kiro-nixos-update'                    # update the whole system
+alias u='kiro-nixos-update'                      # update the whole system
+alias upall='kiro-nixos-update'                  # update the whole system
+alias upa='kiro-nixos-update'                    # update the whole system
+alias ua='kiro-nixos-update'                     # update the whole system
+alias upal='kiro-nixos-update'                   # typo guard: misspelled "upall"
+alias upqll='kiro-nixos-update'                  # typo guard: misspelled "upall"
+alias udpate='kiro-nixos-update'                 # typo guard: misspelled "update"
+alias upate='kiro-nixos-update'                  # typo guard: misspelled "update"
+alias updte='kiro-nixos-update'                  # typo guard: misspelled "update"
+alias updqte='kiro-nixos-update'                 # typo guard: misspelled "update"
+alias nconfig='sudo nano /etc/nixos/configuration.nix' # edit the system configuration: programs, users, services
+alias nswitch='sudo nixos-rebuild switch'        # apply the system configuration
+alias rollback='sudo nixos-rebuild switch --rollback' # go back to the previous system
+alias generations='nixos-rebuild list-generations' # systems you can go back to
+alias search='nix search nixpkgs'                # find a package: search gimp
+alias try='nix-shell -p'                         # use a package without installing it: try gimp
+alias cleanup='sudo nix-collect-garbage'         # remove what no system or user needs, keeps every generation
+alias list='nix-store -q --references /run/current-system/sw | cut -d- -f2- | sort' # list installed packages
+alias big='nix path-info -rs /run/current-system | sort -nk2 | tail -50 | numfmt --to=iec --field=2' # the 50 biggest packages
+alias whichvga='lspci | grep -iE "vga|3d|display"' # which graphics card is in use
+alias kernel='uname -r && ls /run/current-system/kernel-modules/lib/modules' # running and installed kernel
+alias kernels='uname -r && ls /run/current-system/kernel-modules/lib/modules' # running and installed kernel
+alias lxorg='bat /var/log/X.0.log'               # read the Xorg log
+alias lxorgo='bat /var/log/X.0.log.old'          # read the previous Xorg log
+alias neo='fastfetch'                            # system info screen
+alias give-me-azerty-be='setxkbmap be'           # Belgian AZERTY for this session
+alias give-me-qwerty-us='setxkbmap us'           # US QWERTY for this session
+alias bupskel='cp -RfL --no-preserve=mode /run/current-system/sw/share/kiro/skel ~/.skel-backup' # copy the Kiro defaults into your home
+alias cb='install -m644 /run/current-system/sw/share/kiro/skel/.bashrc ~/.bashrc && echo "Copied."' # reset your bash config
+alias cz='install -m644 /run/current-system/sw/share/kiro/skel/.zshrc ~/.zshrc && echo "Copied."'   # reset your zsh config
+alias cf='install -Dm644 /run/current-system/sw/share/kiro/skel/.config/fish/config.fish ~/.config/fish/config.fish && echo "Copied."' # reset your fish config
+alias fix-permissions='sudo chown -R $USER: ~/.config ~/.local' # fix ownership of your config dirs
+alias gpg-check='gpg --keyserver-options auto-key-retrieve --verify' # verify a signature, fetching the key
+alias fix-gpg-check='gpg --keyserver-options auto-key-retrieve --verify' # verify a signature, fetching the key
+alias gpg-retrieve='gpg --keyserver-options auto-key-retrieve --receive-keys' # fetch a developer's gpg key
+alias fix-gpg-retrieve='gpg --keyserver-options auto-key-retrieve --receive-keys' # fetch a developer's gpg key
