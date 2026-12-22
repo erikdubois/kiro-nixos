@@ -9,4 +9,6 @@ The packages and modules an installed Kiro-NixOS updates from. Your system finds
   `sudo nixos-rebuild switch --flake /etc/nixos`. The names of the Kiro apps you can leave out are in
   [modules/kiro-app-groups.nix](modules/kiro-app-groups.nix).
 
+**How-tos** are on GitHub Discussions, such as [installing NVIDIA's own driver](https://github.com/kirodubes/kiro-discussions/discussions/186).
+
 What changed: [CHANGELOG.md](CHANGELOG.md). Questions: https://github.com/kirodubes/kiro-discussions/discussions
