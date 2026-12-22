@@ -4,6 +4,7 @@
 
 **What Changed**
 - First version of this repo: the packages and modules an installed Kiro-NixOS updates from.
+- README: links the launch video.
 - README: says that the how-tos, such as NVIDIA's own driver, are on GitHub Discussions.
 
 **Technical Details**

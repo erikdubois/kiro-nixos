@@ -3,6 +3,10 @@
 The packages and modules an installed Kiro-NixOS updates from. Your system finds them by itself, through
 `/etc/nixos/flake.nix`; there is nothing to download here.
 
+**Watch the video (4:16):** how it started, what makes NixOS different, and what you choose in the installer.
+
+[![Kiro-NixOS: the Kiro desktop on NixOS](https://img.youtube.com/vi/ZIYRQvEonIU/hqdefault.jpg)](https://youtu.be/ZIYRQvEonIU)
+
 - **Update Kiro and NixOS:** `kiro-nixos-update`, or Update in the Ohmychadwm menu.
 - **Go back to the version before:** `rollback`, or pick an older version in the boot menu.
 - **Add or remove apps:** edit `/etc/nixos/configuration.nix`, then run
