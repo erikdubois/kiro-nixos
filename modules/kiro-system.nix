@@ -69,6 +69,13 @@ in
           };
         };
         kiro.cursor.enable = lib.mkDefault true;
+        # SDDM waits until udev has loaded the graphics driver. Started earlier, it sees seat0 change from simpledrm to
+        # the real driver, opens a second screen and stops the first one with the automatic login (seen with nouveau).
+        systemd.services.display-manager = lib.mkIf config.services.displayManager.sddm.enable {
+          preStart = lib.mkBefore ''
+            ${config.systemd.package}/bin/udevadm settle --timeout=10 || true
+          '';
+        };
         environment.systemPackages = [
           (kiroPkg "kiro-sddm-simplicity")
           (kiroPkg "kiro-enable-ssh")
