@@ -123,17 +123,35 @@ in
         systemd.oomd = {
           enable = lib.mkDefault true;
           enableSystemSlice = lib.mkDefault true;
-          enableUserSlices = lib.mkDefault true;
+          # A login is one cgroup, so a kill in user.slice closes the whole desktop: only app.slice below is watched, and
+          # when memory runs out the kernel kills the biggest program
+          enableUserSlices = lib.mkDefault false;
+        };
+        systemd.user.slices.app.sliceConfig = {
+          ManagedOOMMemoryPressure = lib.mkDefault "kill";
+          ManagedOOMMemoryPressureLimit = lib.mkDefault "80%";
         };
 
         # Kiro's tuning files, unchanged: sysctl, modprobe options and blacklists, systemd drop-ins
-        environment.etc = lib.genAttrs kiroEtcFiles (f: {
-          source = "${systemFiles}/etc/${f}";
-        });
+        environment.etc =
+          lib.genAttrs kiroEtcFiles (f: {
+            source = "${systemFiles}/etc/${f}";
+          })
+          // {
+            "systemd/user.conf.d/20-kiro-oom.conf".text = ''
+              [Manager]
+              DefaultOOMScoreAdjust=0
+              DefaultOOMPolicy=continue
+            '';
+          };
         systemd.tmpfiles.packages = [ systemFiles ];
         services.udev.packages = [ systemFiles ];
         boot.kernelModules = [ "ntsync" ];
-        systemd.services."user@".serviceConfig.Delegate = "cpu cpuset io memory pids";
+        systemd.services."user@".serviceConfig = {
+          Delegate = "cpu cpuset io memory pids";
+          # with systemd's 100 and 200 the kernel kills PipeWire and D-Bus before the program that uses the memory
+          OOMScoreAdjust = 0;
+        };
 
         # limits.d/99-kiro.conf and 99-audio.conf (NixOS' pam_limits reads its own file, not limits.d)
         security.pam.loginLimits =

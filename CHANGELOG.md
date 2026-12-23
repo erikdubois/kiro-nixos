@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026.12.23
+
+**What Changed**
+- **Low memory no longer closes the whole desktop.** When memory got tight, `systemd-oomd` could end the complete login
+  session with every open program. Now the kernel ends the program that uses the most memory, and the desktop, sound and
+  D-Bus stay up. Active after the update and a restart.
+
+**Technical Details**
+- `systemd.oomd.enableUserSlices` is off and only the user's `app.slice` is watched (80%): a login is one cgroup, so a kill in `user.slice` closed the desktop.
+- `OOMScoreAdjust=0` on `user@.service`, plus `DefaultOOMScoreAdjust=0` and `DefaultOOMPolicy=continue` for user services.
+- Tested in a VM: rebuild and restart, no failed units; with memory and swap full only the test program was killed.
+
+**Files Modified**
+- `modules/kiro-system.nix`, `CHANGELOG.md`
+
 ## 2026.12.22
 
 **What Changed**
