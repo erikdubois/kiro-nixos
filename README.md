@@ -13,6 +13,50 @@ The packages and modules an installed Kiro-NixOS updates from. Your system finds
   `sudo nixos-rebuild switch --flake /etc/nixos`. The names of the Kiro apps you can leave out are in
   [modules/kiro-app-groups.nix](modules/kiro-app-groups.nix).
 
-**How-tos** are on GitHub Discussions, such as [installing NVIDIA's own driver](https://github.com/kirodubes/kiro-discussions/discussions/186).
+## Change the kernel
+
+The latest kernel starts by default. The LTS kernel (long-term support) is ready in the boot menu too: restart and pick the
+entry with **(lts)** to use it once.
+
+To start another kernel every time, add one line to `/etc/nixos/configuration.nix`, above `# Allow unfree packages`.
+This example picks zen:
+
+```nix
+  boot.kernelPackages = pkgs.linuxPackages_zen;
+```
+
+Use `pkgs.linuxPackages` for LTS or `pkgs.linuxPackages_xanmod_latest` for XanMod. Then build and restart:
+
+```bash
+sudo nixos-rebuild boot --flake /etc/nixos
+reboot
+```
+
+`uname -r` shows the kernel you are running. All the kernels we tested, with their versions:
+[how to change kernels](https://github.com/kirodubes/kiro-discussions/discussions/188).
+
+## Install NVIDIA's own driver
+
+Kiro-NixOS starts on the open driver (nouveau), which is fine for the desktop. For games or CUDA you may want NVIDIA's own
+driver. These lines are for GTX 16, RTX 20 and newer cards. Turn off Secure Boot first, then add them to
+`/etc/nixos/configuration.nix`, above `# Allow unfree packages`:
+
+```nix
+  services.xserver.videoDrivers = [ "nvidia" ];
+  hardware.nvidia.open = true;
+  hardware.graphics.enable32Bit = true; # for Steam and Wine
+```
+
+Build and restart with the same two commands as for the kernel. It takes about 3 GB of disk space, and `nvidia-smi` then
+shows your card and the driver version. GTX 900 and GTX 10 cards need other lines, and laptops with two graphics chips need
+more settings: [how to install NVIDIA's own driver](https://github.com/kirodubes/kiro-discussions/discussions/186).
+
+## Go back
+
+The new kernel or driver does not start, or you do not like it? Restart and pick the previous version in the boot menu.
+To go back for good, take the lines out of `configuration.nix` and build and restart once more. If you leave them in, they
+come back at the next rebuild.
+
+## More
 
 What changed: [CHANGELOG.md](CHANGELOG.md). Questions: https://github.com/kirodubes/kiro-discussions/discussions

@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026.12.26
+
+**What Changed**
+- README: explains how to change the kernel, how to install NVIDIA's own driver, and how to go back from either.
+
+**Technical Details**
+- Short versions of the two how-tos on GitHub Discussions (188 and 186); the kernel table and the older NVIDIA cards stay there.
+
+**Files Modified**
+- `README.md`, `CHANGELOG.md`
+
 ## 2026.12.23
 
 **What Changed**
