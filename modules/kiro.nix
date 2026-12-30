@@ -8,6 +8,7 @@
     ./kiro-apps.nix
     ./kiro-dot-files.nix
     ./kiro-system.nix
+    ./kiro-user-packages.nix
   ];
 
   programs.ohmychadwm.enable = lib.mkDefault true;

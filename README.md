@@ -20,6 +20,9 @@ These are packages in this flake, also for a NixOS without the Kiro desktop:
 
 - **200 icon themes:** all 103 Surfn themes and all 97 neo-candy themes
 - **GTK themes:** Arc in 56 colours and Celestial in 66 colours, light and dark
+- **34 themes, icon sets and mouse pointers** that nixpkgs does not have, or only in other colours: Colloid in Nord, Dracula, Gruvbox, Everforest and Catppuccin,
+  Vimix, Layan, Gruvbox Material, Bibata in more colours, Sweet and others ([list](pkgs/more-themes/default.nix))
+- **The dock:** `plank-reloaded`, and 200 themes for it in `kiro-plank-themes`
 
 Each icon theme brings the themes it builds on.
 
