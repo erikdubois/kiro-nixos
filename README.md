@@ -16,14 +16,29 @@ The packages and modules an installed Kiro-NixOS updates from. Your system finds
 ## Surfn icons and Arc-Dawn on any NixOS
 
 All 103 Surfn icon themes are packages in this flake, also for a NixOS without the Kiro desktop. Each one brings the themes
-it builds on. In your own `flake.nix`:
+it builds on.
+
+**On Kiro-NixOS**, add one line to `/etc/nixos/flake.nix`, under `./configuration.nix`:
+
+```nix
+{ environment.systemPackages = with kiro-nixos.packages.x86_64-linux; [ surfn-tela-nord ]; }
+```
+
+**On any other NixOS**, in your own `flake.nix`. `specialArgs` makes `inputs` known in `configuration.nix`:
 
 ```nix
 inputs.kiro-nixos.url = "github:erikdubois/kiro-nixos";
 inputs.kiro-nixos.inputs.nixpkgs.follows = "nixpkgs";
+
+outputs = inputs@{ nixpkgs, ... }: {
+  nixosConfigurations.my-pc = nixpkgs.lib.nixosSystem {
+    specialArgs = { inherit inputs; };
+    modules = [ ./configuration.nix ];
+  };
+};
 ```
 
-And in `configuration.nix`, with `inputs` passed on through `specialArgs`:
+And in `configuration.nix`, which starts with `{ inputs, pkgs, ... }:`
 
 ```nix
 environment.systemPackages = with inputs.kiro-nixos.packages.x86_64-linux; [

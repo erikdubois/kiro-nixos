@@ -4,7 +4,8 @@
 
 **What Changed**
 - **All 103 Surfn icon themes are packages in this flake**, also for a NixOS without the Kiro desktop: `surfn`,
-  `surfn-papirus-bluegrey`, `surfn-tela-nord` and so on. The README shows how to install them.
+  `surfn-papirus-bluegrey`, `surfn-tela-nord` and so on. The README shows how to install them, on
+  Kiro-NixOS and on any other NixOS.
 - **Surfn-Kiro falls back to the Breeze icons again.** Icons that Surfn-Kiro does not have itself were missing on NixOS.
 
 **Technical Details**
