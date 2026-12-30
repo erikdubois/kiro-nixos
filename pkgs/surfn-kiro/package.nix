@@ -3,8 +3,7 @@
   stdenvNoCC,
   fetchFromGitHub,
   gtk3,
-  kdePackages,
-  adwaita-icon-theme,
+  callPackage,
   hicolor-icon-theme,
 }:
 
@@ -21,19 +20,15 @@ stdenvNoCC.mkDerivation {
 
   nativeBuildInputs = [ gtk3 ];
 
-  # index.theme: Inherits=breeze,gnome,hicolor
-  propagatedBuildInputs = [
-    kdePackages.breeze-icons
-    adwaita-icon-theme
-    hicolor-icon-theme
-  ];
+  propagatedBuildInputs = [ hicolor-icon-theme ];
 
   dontBuild = true;
   dontDropIconThemeCache = true;
-  # breeze-icons brings Qt; an icon theme has no apps to wrap
-  dontWrapQtApps = true;
   # 14k icon symlinks; nothing to strip or patch
-  dontFixup = true;
+  dontStrip = true;
+  dontPatchELF = true;
+  dontPatchShebangs = true;
+  dontRewriteSymlinks = true;
 
   installPhase = ''
     runHook preInstall
@@ -41,6 +36,8 @@ stdenvNoCC.mkDerivation {
     mkdir -p $out/share/icons
     cp -r usr/share/icons/Surfn-Kiro $out/share/icons/
     gtk-update-icon-cache --force $out/share/icons/Surfn-Kiro
+    # index.theme: Inherits=breeze,gnome,hicolor
+    ln -s ${callPackage ../breeze-icon-files/package.nix { }}/share/icons/breeze $out/share/icons/breeze
     install -Dm644 -t $out/share/licenses/surfn-kiro LICENSE LICENSE-breeze LICENSE-third-party
 
     runHook postInstall
@@ -50,6 +47,8 @@ stdenvNoCC.mkDerivation {
     description = "Surfn-Kiro icon theme";
     homepage = "https://github.com/kirodubes/surfn-kiro";
     license = lib.licenses.cc-by-nc-sa-40;
+    # after Plasma's breeze, before the one of ../surfn-themes; with equal priority NixOS prints a warning for each file
+    priority = 9;
     platforms = lib.platforms.all;
   };
 }

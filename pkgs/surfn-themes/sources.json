@@ -1,0 +1,1327 @@
+{
+  "surfn": {
+    "theme": "Surfn",
+    "rev": "a496ef75dd874195f0d74c4c70108217c3188612",
+    "date": "2026-12-21",
+    "hash": "sha256-eDy//bTGEYOAMlFGUlF0QCeK5XqWcNF3/UQwJX3Gz6U=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Numix",
+      "Numix-Circle",
+      "breeze",
+      "Paper",
+      "Papirus",
+      "Moka",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-arc-breeze": {
+    "theme": "Surfn-Arc-Breeze",
+    "rev": "b65a1f6ab010580e780df578478b1934d074461b",
+    "date": "2026-06-23",
+    "hash": "sha256-EOTipe2+ArWFmbAtSfhxuJ5+rOZjbpmZ9olulNPe4Lk=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "breeze",
+      "Sardi",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-arch-blue": {
+    "theme": "Surfn-Arch-Blue",
+    "rev": "041e202bb4bf1d16675804fdcc977023a5dc0ed0",
+    "date": "2026-06-23",
+    "hash": "sha256-zFGbjYVhJuh2Ao8cuDehvhxH9eK/9DoXkMNtvaoQAQ0=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "Sardi",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "breeze",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-breeze-arc": {
+    "theme": "Surfn-Breeze-Arc",
+    "rev": "b9bc8600bac5a3675c50844bd53494de679d4a7f",
+    "date": "2026-06-23",
+    "hash": "sha256-PZjRJKXjswzQta6ju1z3mfpP7Y+Me6urknQX+/03Wtk=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "breeze",
+      "Surfn",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-breeze-dark": {
+    "theme": "Surfn-Breeze-Dark",
+    "rev": "278db88d5107458bdb151828e752fbd0d819f8a8",
+    "date": "2026-06-23",
+    "hash": "sha256-KDYO3ulpO7FjG//eryO2r8AnXVOv3u1sd0L1OvCqyWA=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "breeze",
+      "Sardi",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-dracul": {
+    "theme": "Surfn-Dracul",
+    "rev": "d08829decd84301b23d625f3d0d40f7e8d5f524a",
+    "date": "2026-06-23",
+    "hash": "sha256-WHSk9D05nLkbiSjoES5FxMCedYlgUgxF5RyniAhkLBg=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "breeze-dark",
+      "Zafiro",
+      "ubuntu-mono-dark",
+      "Mint-X",
+      "elementary",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-aqua": {
+    "theme": "Surfn-Horst-Aqua",
+    "rev": "c3da3900f199e94106bec76809b93bfc81d548b7",
+    "date": "2026-06-24",
+    "hash": "sha256-i6ItJLm1F5si3J+gGwB0FZ9wnzVAkmRZZu5ztHuXGZ0=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-blue": {
+    "theme": "Surfn-Horst-Blue",
+    "rev": "71f7509511d6a3349bb3a0e63000c89fefe47b52",
+    "date": "2026-06-24",
+    "hash": "sha256-NjPvTik1jlwre7kZtQi1xClcMaHBdCdv0n5BM7KgxG4=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-brown": {
+    "theme": "Surfn-Horst-Brown",
+    "rev": "b0624d2b7750035990092389c98053c959206f95",
+    "date": "2026-06-24",
+    "hash": "sha256-5P/NaV9V3mp17B4h1y4Evklm+5jvViI2kdH1U/qekak=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-casablanca": {
+    "theme": "Surfn-Horst-Casablanca",
+    "rev": "e1b54159b1921c7efc910a8c7ac2de13de57d6aa",
+    "date": "2026-06-24",
+    "hash": "sha256-rWX8itKAIwFBMSfGy8w6HP3i1NuLLuO+iMi0VxBMrbs=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-dark-blue": {
+    "theme": "Surfn-Horst-Dark-Blue",
+    "rev": "0a2973be6fb8273db88eb463ea011c91a32afd34",
+    "date": "2026-06-24",
+    "hash": "sha256-6QXNxhMDVwSgLtnVHSLnFcadoUEZFYLjz0H3nNArDIk=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-green": {
+    "theme": "Surfn-Horst-Green",
+    "rev": "dd95988fe3f19e188e926c22e1e85f8299272908",
+    "date": "2026-06-24",
+    "hash": "sha256-3OMUlf/bVZgBtNiZI/lrsBef0MvCROilIm34D18mgE4=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-grey": {
+    "theme": "Surfn-Horst-Grey",
+    "rev": "bb978f734530b8f8981d41719fdec44617b57557",
+    "date": "2026-06-24",
+    "hash": "sha256-+rf0rfvx4x1A58niTCvUBiSxsGwlA4Xd0mEPc6bEFh0=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-lilac": {
+    "theme": "Surfn-Horst-Lilac",
+    "rev": "8e71c7ca8c20b36f49201d36b85dcaeed7b2591d",
+    "date": "2026-06-24",
+    "hash": "sha256-tPwWpbkt7igk6fXrN+pcCFOT6DVQCyXZ5aPLF+jmLq8=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-orange": {
+    "theme": "Surfn-Horst-Orange",
+    "rev": "fa50ba2da703e82ee96cfbdc04b254bec94ccb61",
+    "date": "2026-06-24",
+    "hash": "sha256-7iQaMaQkZ4eiwzaThCh2STj3XhAfdWaFh2p4/1Hc0Hs=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-pink": {
+    "theme": "Surfn-Horst-Pink",
+    "rev": "6b46e1d80761eed6380dbe9d86ecddfdc2509d67",
+    "date": "2026-06-24",
+    "hash": "sha256-XPpkaPRpb8CKHP+D28ULu8Q+xlRlrqcYHOKs0yVGBXM=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-purple": {
+    "theme": "Surfn-Horst-Purple",
+    "rev": "b3ac637f9a9a168971fca789c1e2c645ad07a005",
+    "date": "2026-06-24",
+    "hash": "sha256-+FioQ4QTwvnNwAVmmLwnmLkKCmqVr0keexxFrcA74hY=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-red": {
+    "theme": "Surfn-Horst-Red",
+    "rev": "4150a161fcc8ccb0ec03643945841904716cd9cb",
+    "date": "2026-06-24",
+    "hash": "sha256-tOPhR3GOFoX2AfwWTLB0paMcxTF7Xglj9UxdwtPn0bs=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-sand": {
+    "theme": "Surfn-Horst-Sand",
+    "rev": "d4c5054ed8c45f6dcd5428430b74d472f292ca04",
+    "date": "2026-06-24",
+    "hash": "sha256-0hlx4jElMbPHt9RdqG8xRK141+bmnJ2N0WWWVVjHUZw=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-teal": {
+    "theme": "Surfn-Horst-Teal",
+    "rev": "69ed19c90817e05738b88b2bdab37a905542239f",
+    "date": "2026-06-24",
+    "hash": "sha256-ClE8l3Arngyn3RgIYh5lLbL5ubDCVWaApWDSMehkf2E=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-horst-yellow": {
+    "theme": "Surfn-Horst-Yellow",
+    "rev": "38c4e3cef51e2e933ecad249c041522409e94aba",
+    "date": "2026-06-24",
+    "hash": "sha256-KY8uy+nQvhA3XU0wutpR+i/+icsg/8A/5AubzVb36oU=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-luv": {
+    "theme": "Surfn-Luv",
+    "rev": "a7e0121c899fb62ef6c56a5d50a5c8212e343f48",
+    "date": "2026-06-23",
+    "hash": "sha256-PRCTXsai6CAEXakHGMAUK2lOGWWl2iRSO+QknpNpCzM=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "Sardi",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "breeze",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-luv-red": {
+    "theme": "Surfn-Luv-Red",
+    "rev": "edfcb167a06730e01a38f9c40c612a42811211cc",
+    "date": "2026-06-23",
+    "hash": "sha256-QwP7UrJng2w+xhIuolrhPsqCAeWMvJR6POkMa+vHNZw=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "Sardi",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "breeze",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-majestic": {
+    "theme": "Surfn-Majestic",
+    "rev": "2ea6d99456393c87c21bbf723fbe105f882de1a7",
+    "date": "2026-06-23",
+    "hash": "sha256-DSpd5+BrBFCvqbzETs1vP0GlW5jQ/1coMZ3r64WX2gk=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "Sardi",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "breeze",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-x-aqua": {
+    "theme": "Surfn-Mint-X-Aqua",
+    "rev": "692556e8a2fcc790c31047234c85b51b13f30fc7",
+    "date": "2026-06-23",
+    "hash": "sha256-1bGkU9twlogWbeekXC2JDAv1bRXJzlIpVtnnaDnnRqc=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-x-blue": {
+    "theme": "Surfn-Mint-X-Blue",
+    "rev": "53d4842ad22f61327aef5ac9c28ee9d3475a0774",
+    "date": "2026-06-23",
+    "hash": "sha256-8AQ08ovUblnRQVHAQTjR7YeiKiMSxdwuYa8xtOr8Hb4=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-x-brown": {
+    "theme": "Surfn-Mint-X-Brown",
+    "rev": "e042deab30350d29c6b327ae3db3beda5864d0ca",
+    "date": "2026-06-23",
+    "hash": "sha256-bjHaYTewXQ9FwNBOhh2GeEUh2V5hWovjQ2pCZZUzs08=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-x-grey": {
+    "theme": "Surfn-Mint-X-Grey",
+    "rev": "87b8468c652141dbe634df39825233d5de56fbe2",
+    "date": "2026-06-23",
+    "hash": "sha256-arwNDIXZ7KuNc8/O1Tm3p4ZZMbPtB4btvPq7S8cMKy4=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-x-orange": {
+    "theme": "Surfn-Mint-X-Orange",
+    "rev": "85012f0e7feae6c0655d41be082af48b01d1a8cd",
+    "date": "2026-06-23",
+    "hash": "sha256-cWAT4QHWeZE39UNTQsMxJheyBvqRL8dY1m2FlFp+Mxg=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-x-pink": {
+    "theme": "Surfn-Mint-X-Pink",
+    "rev": "addf14a5e18d0a914c38bdd21cdd3467d4065897",
+    "date": "2026-06-23",
+    "hash": "sha256-knFdb8v33Qo6TRTxc5eBp/aPk8euWI+3/A01X1ubL3c=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-x-purple": {
+    "theme": "Surfn-Mint-X-Purple",
+    "rev": "a2576909775c40cb438e44b99800bac625f6dc74",
+    "date": "2026-06-23",
+    "hash": "sha256-PhtMVyqz+K1nTRZzAz+1UZy7Yl/6CGOTIxeQw3JSUNI=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-x-red": {
+    "theme": "Surfn-Mint-X-Red",
+    "rev": "bcd36740a5013ab84c8490c760e580cceb0a72c2",
+    "date": "2026-06-23",
+    "hash": "sha256-0361QzZwUwTcOhFTQGTwszowy/lp4GnofIJUyhh5lPA=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-x-sand": {
+    "theme": "Surfn-Mint-X-Sand",
+    "rev": "a275cedc875ff4e345abe2ed867af46efe9daa42",
+    "date": "2026-06-23",
+    "hash": "sha256-1qRHOCbvU8JqTGSg/bmz3Md5KMd75nf5saY+nW7UODI=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-x-teal": {
+    "theme": "Surfn-Mint-X-Teal",
+    "rev": "56b7714ca7259b7abdc8129a6329501327c4d485",
+    "date": "2026-06-23",
+    "hash": "sha256-GR5QYOfATt3DMLFa49rHEjoVgo0XU3zJjsBVtTyPocc=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-x-yellow": {
+    "theme": "Surfn-Mint-X-Yellow",
+    "rev": "2cf4e392ca24fe3d01dfc28ca06817ea11764333",
+    "date": "2026-06-23",
+    "hash": "sha256-HVp1AATHI4g1orzcT+zvlxsk7duijmBdNg3okCgy+do=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-y-aqua": {
+    "theme": "Surfn-Mint-Y-Aqua",
+    "rev": "7c10ef6130ea7c613aa6ab44d3fed5a81f31d449",
+    "date": "2026-06-23",
+    "hash": "sha256-Ehkp95DVz6Nqldiduzchy7Xzl+kVzmN1Xb3wSUKgPbs=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-y-blue": {
+    "theme": "Surfn-Mint-Y-Blue",
+    "rev": "8050bbeadd5a5e1ac2645de0948803a76b3cd1a3",
+    "date": "2026-06-23",
+    "hash": "sha256-auLyOa6bNV3r9bVvrKoq+HZSIUAWOiK4RDvCc4I99fY=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-y-cyan": {
+    "theme": "Surfn-Mint-Y-Cyan",
+    "rev": "443658fd1bb9e8c56ca46cfea0e50d51dba3f7ea",
+    "date": "2026-06-23",
+    "hash": "sha256-79eP9OVTw/2FJITLnveocoXdD8rQD9zMMD2miZbdzNM=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-y-grey": {
+    "theme": "Surfn-Mint-Y-Grey",
+    "rev": "fa5c27f913cebfa645997a0e6acdc71decc4ead4",
+    "date": "2026-06-23",
+    "hash": "sha256-fHgjWjQhXEWEAI9NJw7WmG0SE7U0d1xGcapOplU4h0Q=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-y-navy": {
+    "theme": "Surfn-Mint-Y-Navy",
+    "rev": "98d282a3aa38a751f4a73ee40f0f7ac6f058a77f",
+    "date": "2026-06-23",
+    "hash": "sha256-qjoeMQO6SYMaTO9ZqLlpBSoXsevr1Mcbl7DIyNFjxPc=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-y-orange": {
+    "theme": "Surfn-Mint-Y-Orange",
+    "rev": "cc26fae715cbd70560af47473f2e283d9111b1cb",
+    "date": "2026-06-23",
+    "hash": "sha256-l1s9V2h8Dm8zVWfdoZszEO8TiH1Q7+RwXFmfPHFUJ1s=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-y-pink": {
+    "theme": "Surfn-Mint-Y-Pink",
+    "rev": "e8a9ff9972946c44fc5574ae3e6e4c5e30e549cc",
+    "date": "2026-06-23",
+    "hash": "sha256-/vGnzF1PkXGquF3xos1+rIrfmctJ0dYv1r23WsKhJBI=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-y-purple": {
+    "theme": "Surfn-Mint-Y-Purple",
+    "rev": "438e7defa02df8c6702a57322ffdfd0a1c238d48",
+    "date": "2026-06-23",
+    "hash": "sha256-l6inDKRv6EzHEUf0I8Q9IuUzRpAgRDl5DjltoVpIOMs=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-y-red": {
+    "theme": "Surfn-Mint-Y-Red",
+    "rev": "ebd62cd52613567781ac6a754b8c671b1538f628",
+    "date": "2026-06-23",
+    "hash": "sha256-rAmjTKeR4wSOWYN/Q8tjxqxdR3Jrh5M4sVsJ6tSDeI8=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-y-sand": {
+    "theme": "Surfn-Mint-Y-Sand",
+    "rev": "6d1327bc215ddc759e4c303bf8af35a364ea3812",
+    "date": "2026-06-23",
+    "hash": "sha256-NpBTXlDH/Hr3akQnGF7+BNsGvik1LmVbBz0wjuuDqcM=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-y-teal": {
+    "theme": "Surfn-Mint-Y-Teal",
+    "rev": "870adc77d14b92d32db5a24c073c8828ec0f2c47",
+    "date": "2026-06-23",
+    "hash": "sha256-BBfm5cmTUl5z1ySAPm4ID+MOzBPSwpPTgXYL4qVU5fA=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-mint-y-yaru": {
+    "theme": "Surfn-Mint-Y-Yaru",
+    "rev": "806e0fad1c4b120876d5f24c64f38bdf15b607b8",
+    "date": "2026-06-23",
+    "hash": "sha256-36F1rmcucXZFcFRKVKR628ufMHxbMqLpxbWyijwpKYw=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "Adwaita",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-numix": {
+    "theme": "Surfn-Numix",
+    "rev": "efe055ae149e4a72b7a88f77fcccc2796e345277",
+    "date": "2026-06-23",
+    "hash": "sha256-30gnIUK6YukE+RcTNU2uJfnQVdzEbjbgOZJCgacJna8=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "Numix-Circle",
+      "Numix",
+      "Sardi",
+      "Papirus",
+      "Moka",
+      "breeze",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-numix-misty": {
+    "theme": "Surfn-Numix-Misty",
+    "rev": "6f6af45144557eedeadb400bf4a97ad3b6d38ec7",
+    "date": "2026-06-23",
+    "hash": "sha256-1rdf+0iArbXYywLcjcqVnUUMa9rm23ByyJkyti7K/4Q=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "Sardi",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "breeze",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-numix-polo": {
+    "theme": "Surfn-Numix-Polo",
+    "rev": "90dd60ee35210f64c931c02387ed8948db9a042d",
+    "date": "2026-06-23",
+    "hash": "sha256-CD6amvGluk2YjNmQ8/nJxOggYPhmg0EUi6vD2nUZdB8=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "Sardi",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "breeze",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-numixs": {
+    "theme": "Surfn-Numixs",
+    "rev": "fa20eda193101738518af5750b9a9e92ea4b41a0",
+    "date": "2026-06-23",
+    "hash": "sha256-6zrPlZ+6941jRC5NW+ZYlPJwAVjqowCZOba3UulsmaQ=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "Numix-Circle",
+      "Numix",
+      "Sardi",
+      "Papirus",
+      "Moka",
+      "breeze",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-orange": {
+    "theme": "Surfn-Orange",
+    "rev": "afcfbe8a385fb3379b33453978e02e60421adcf4",
+    "date": "2026-06-23",
+    "hash": "sha256-rAgvbCkjaQNNQgr+FjLhNDelAkwFoj0tQx36SwNJusw=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "Sardi",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "breeze",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-adwaita": {
+    "theme": "Surfn-Papirus-Adwaita",
+    "rev": "afb7cf58a70e4c33a17e869bd70d5da09231a222",
+    "date": "2026-06-23",
+    "hash": "sha256-rMCvUMvYrfjstCPmli8OgrFslqWeEqDrBuRBvZVjGz4=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-black": {
+    "theme": "Surfn-Papirus-Black",
+    "rev": "5df4da1ed7e426b5d368767e949d6461973e962f",
+    "date": "2026-06-23",
+    "hash": "sha256-dejotOqMi88yqsi7cjVo405zbaPrQEey7RP2ZljIP7Y=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-blue": {
+    "theme": "Surfn-Papirus-Blue",
+    "rev": "d1a66572c05bf6a55a067ff1d91e4d6a9e33caeb",
+    "date": "2026-06-23",
+    "hash": "sha256-is6qQ8GH8HULF4zwC4pxp0wZb/ldtdr7vTcwlvEgp6w=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-bluegrey": {
+    "theme": "Surfn-Papirus-Bluegrey",
+    "rev": "7ba9e3ce8186a4c6bdd5d7750f58a4338c78a81c",
+    "date": "2026-06-23",
+    "hash": "sha256-yG4fNOtVcsE1LZCNMfnGzNnGzMz1yOPWOC8+zmmG/T8=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-breeze": {
+    "theme": "Surfn-Papirus-Breeze",
+    "rev": "5afec759f7c23367872f2c3ef0d76268f8174d39",
+    "date": "2026-06-23",
+    "hash": "sha256-jPrJbIv7CkY13XksjgLlG4Ie3bnQdJXvL1xg/gAcfQw=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-brown": {
+    "theme": "Surfn-Papirus-Brown",
+    "rev": "89f7c7dea1b1735ab3148ee3f10e70eb61f939ec",
+    "date": "2026-06-23",
+    "hash": "sha256-OMefN7L7eNvXMCzosCURm4nJRrs2be04oPR6LgawF0w=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-carmine": {
+    "theme": "Surfn-Papirus-Carmine",
+    "rev": "488d47fba7bef6a067666985fb8b711430ab1cc9",
+    "date": "2026-06-23",
+    "hash": "sha256-iLIv1QrCoJbLkip8oN+6hso9Bku0XBRZw4xVBybyDK0=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-casablanca": {
+    "theme": "Surfn-Papirus-Casablanca",
+    "rev": "3bd67c6eea6289b3f47d86a59e864cf22ce1fd59",
+    "date": "2026-06-23",
+    "hash": "sha256-eEBK+xZnVgbX2TSxgLWFazg/BRnndH1eZYUQQS5lBUc=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "breeze",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-cyan": {
+    "theme": "Surfn-Papirus-Cyan",
+    "rev": "81fcc07c8c9d72d034e2c00e8ad4640d7f21e26f",
+    "date": "2026-06-23",
+    "hash": "sha256-asd/kVhdXF4a04Vug8UmOFc4v9N1roBxNe4jEWPjpBc=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-darkcyan": {
+    "theme": "Surfn-Papirus-Darkcyan",
+    "rev": "4be7584f03937ffaa2dd659023bc1ccd83cdf1f0",
+    "date": "2026-06-23",
+    "hash": "sha256-5mCuzWKjK57pDR0+CwxM7Y3/E4BjVSCjMchL+CZ0g3Q=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-deeporange": {
+    "theme": "Surfn-Papirus-Deeporange",
+    "rev": "574b8f3a57277383db88936e7b547fa28bfcaad8",
+    "date": "2026-06-23",
+    "hash": "sha256-l3EXrEbEJWHbblr6zKMJnpVcxEbO44g+BB0+CtwGw+Q=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-green": {
+    "theme": "Surfn-Papirus-Green",
+    "rev": "56a8d22e8f2500bbfc6ae2084db5bead93678039",
+    "date": "2026-06-23",
+    "hash": "sha256-JX0xX2ZOC0bBGxefLgtLl+iFnOoRN8dsNmdbDs7RRDo=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-grey": {
+    "theme": "Surfn-Papirus-Grey",
+    "rev": "15333dac6bf2d310a3bc2dd5d2e70d4bbaed3fd2",
+    "date": "2026-06-23",
+    "hash": "sha256-aPdaKFSbTvb5ojur6qvSmF1jp5jWoQR+i82uRH+4ipQ=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-indigo": {
+    "theme": "Surfn-Papirus-Indigo",
+    "rev": "7327be050fbd544cf7775f9968ee0ad3b53ae1c2",
+    "date": "2026-06-23",
+    "hash": "sha256-tAZFr3QD/ugdLdqgJPXtZGLCPK/1KtxEvFo2to853So=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-magenta": {
+    "theme": "Surfn-Papirus-Magenta",
+    "rev": "b6856f430ba9e1e55f22e178cf9462aca016bcf4",
+    "date": "2026-06-23",
+    "hash": "sha256-WV5XLfje8FlJ7fjxsyarAmESIuIfmN2LkIG3aPJNOdY=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-nordic": {
+    "theme": "Surfn-Papirus-Nordic",
+    "rev": "b0f7032841f6bb4c6b516e01058c3398b9d02646",
+    "date": "2026-06-23",
+    "hash": "sha256-VICFPbMW9vxzKcwWKoyAHXN3SiWR1imHwoNyjldzc6I=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-orange": {
+    "theme": "Surfn-Papirus-Orange",
+    "rev": "6590b1509da29b57c6b1d204cb76386c33a5fd0e",
+    "date": "2026-06-23",
+    "hash": "sha256-mkTldTFo09ne1JV2QLlPdu6YHwTG7iPYIM3jv8qgYQ4=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-palebrown": {
+    "theme": "Surfn-Papirus-Palebrown",
+    "rev": "ba0fdbec8b81d2bcd3b43a9a26a2e60fec36c2e5",
+    "date": "2026-06-23",
+    "hash": "sha256-ZAGqpcqhru7Z21AvmN+j0lHRQbEFVlkyJd97jjpcdOg=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-paleorange": {
+    "theme": "Surfn-Papirus-Paleorange",
+    "rev": "a38f1e6f1ec469e262a91bb44dd82cdb0b6c8e57",
+    "date": "2026-06-23",
+    "hash": "sha256-Hd6vhNJHmOYz0MIYKkqCJy+tyLgRNsrPKrzOBL5jQ/0=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-pink": {
+    "theme": "Surfn-Papirus-Pink",
+    "rev": "9c5cde22ea6a6b37733a4da894802cd893cb82b0",
+    "date": "2026-06-23",
+    "hash": "sha256-2KYM+Irw2+7AzHH7Py9JTWRBFrjJsc1n21Bp1Ey1tIQ=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-red": {
+    "theme": "Surfn-Papirus-Red",
+    "rev": "b6bf86304cae18f3d393048244f3cae608e44848",
+    "date": "2026-06-23",
+    "hash": "sha256-ewxmmlGFe5Ht+dUB4OjRdWNPDZSZaSdWEhQVFvWPC1c=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-teal": {
+    "theme": "Surfn-Papirus-Teal",
+    "rev": "df98ed187846ce3f27a6f37106fdcf16a06bd595",
+    "date": "2026-06-23",
+    "hash": "sha256-ujLnDBafL6pH6tdKtOJWCWJoKPVzAAk1mdchGr8P7/U=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-violet": {
+    "theme": "Surfn-Papirus-Violet",
+    "rev": "79eeb3889993be3a933733aa11053a3ae249187d",
+    "date": "2026-06-23",
+    "hash": "sha256-YfD9jg6oLeJaTJdg1NoBIThAzCHUKN1dQM4PGeTSMU0=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-white": {
+    "theme": "Surfn-Papirus-White",
+    "rev": "3a242be50e4d4657a5e62d6a5aa206d100e608aa",
+    "date": "2026-06-23",
+    "hash": "sha256-wwIO9/COxpjdB2vcFMdALRswSOxjvN5bbvoWMDnZ1cU=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-yaru": {
+    "theme": "Surfn-Papirus-Yaru",
+    "rev": "d5ca3657325c1ae5fa4526632cef476facad059b",
+    "date": "2026-06-23",
+    "hash": "sha256-GrCDyyoV6NrVQfpiTxwApt7OP7oo+EtUW4Tog1BLbcI=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-papirus-yellow": {
+    "theme": "Surfn-Papirus-Yellow",
+    "rev": "e462dd38c658c28b48c8671c8fb394892d71dde8",
+    "date": "2026-06-23",
+    "hash": "sha256-vW8G8YBX43DZaiA18SL83aoDD9zchZOhpDplB5Yl/bM=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-plasma-dark": {
+    "theme": "Surfn-Plasma-Dark",
+    "rev": "1915c2efe006b448333c8d35fa30f1166d590ef3",
+    "date": "2026-06-23",
+    "hash": "sha256-uyF9J0EJDKUWin5ch9/+AW3qMTilWXzCwjm85uzVFv0=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "breeze-dark",
+      "breeze",
+      "hicolor"
+    ]
+  },
+  "surfn-plasma-dark-breeze": {
+    "theme": "Surfn-Plasma-Dark-Breeze",
+    "rev": "c7f706f2e8f1e4427de43b780e92ce6a269bbfad",
+    "date": "2026-06-23",
+    "hash": "sha256-suTz3Tia9HoU+ZR6vyrHlJOkluHMIaUkth6XG+4onDA=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "breeze-dark",
+      "breeze",
+      "hicolor"
+    ]
+  },
+  "surfn-plasma-dark-qogir": {
+    "theme": "Surfn-Plasma-Dark-Qogir",
+    "rev": "2c539778a2ef72f4de81659600d5c74a683b00a1",
+    "date": "2026-06-23",
+    "hash": "sha256-pWC1v+YKOBQa8hMsp63Y2ezw/3N/zHUzahmynZItXT8=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn-Plasma-Dark",
+      "breeze-dark",
+      "breeze",
+      "hicolor"
+    ]
+  },
+  "surfn-plasma-dark-tela": {
+    "theme": "Surfn-Plasma-Dark-Tela",
+    "rev": "fec4148f093bd14368bad41cd84208b8f613cf03",
+    "date": "2026-06-23",
+    "hash": "sha256-812uz9jcE3a15/wIBJnrvIezFlsAwI8Yy4wUdlEVPkA=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn-Plasma-Dark",
+      "breeze-dark",
+      "breeze",
+      "hicolor"
+    ]
+  },
+  "surfn-plasma-flow": {
+    "theme": "Surfn-Plasma-Flow",
+    "rev": "b04f285d341a54bf99e4ac5bea2f66218b4bade6",
+    "date": "2026-06-23",
+    "hash": "sha256-4y5mHCfacB7A6jlitd5ehhjd+nfw9rTDI4QFJDVaM0I=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "breeze-dark",
+      "Surfn-Plasma-Dark",
+      "breeze",
+      "hicolor"
+    ]
+  },
+  "surfn-plasma-light": {
+    "theme": "Surfn-Plasma-Light",
+    "rev": "66c55ec6b5db408e22562b0abe838f4ff4761fd3",
+    "date": "2026-06-23",
+    "hash": "sha256-0RURhea1cLM+LvlErEwGVDFzdo8Mt/yPTpIAdKaffyE=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn-Plasma-Dark",
+      "breeze",
+      "hicolor"
+    ]
+  },
+  "surfn-qogir": {
+    "theme": "Surfn-Qogir",
+    "rev": "c61e0b5cb7d642be948e547d6988569e731be41a",
+    "date": "2026-06-23",
+    "hash": "sha256-8FAlYCdcsceoX6XTzKKokyDTwl8AGFgv0MH6B6KddPY=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn-Arc",
+      "Surfn",
+      "Sardi",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "breeze",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-tela": {
+    "theme": "Surfn-Tela",
+    "rev": "479dfdd6a72d0dcb4555ef5d585bf15b16bbe333",
+    "date": "2026-06-23",
+    "hash": "sha256-ZSzUdAtugfEWrR+u8PB1dslg5wBfDunnfn78DBQX/mA=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-black": {
+    "theme": "Surfn-Tela-Black",
+    "rev": "760495ad3da9225968c0a6509a8405ddd7b53146",
+    "date": "2026-06-23",
+    "hash": "sha256-kK1WVir9ZZEzRFNnpgbLQ4aUgSYrm4H0LLcmwGD+vDE=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-blue": {
+    "theme": "Surfn-Tela-Blue",
+    "rev": "47e8463bb59e167dcffe79cc51abdf8e458c72a9",
+    "date": "2026-06-23",
+    "hash": "sha256-RH2oaWN4ljBpzkbjRZJEhVJK+Utd/JvSZohWX6EGdS0=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-brown": {
+    "theme": "Surfn-Tela-Brown",
+    "rev": "b70c229589563a18da42ec6b03e08c5f17e15716",
+    "date": "2026-06-23",
+    "hash": "sha256-TslO/zodyFMytH0UDDnswxd37xtAxQ3WFB1DkRHA5RE=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-dracula": {
+    "theme": "Surfn-Tela-Dracula",
+    "rev": "88817f243f8050ffb9e3906a830f049ba037e46a",
+    "date": "2026-06-23",
+    "hash": "sha256-YYViFtB9x+F5mgUhl8PRXufuxAS+Rl8VJQzpdTtQnhQ=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-green": {
+    "theme": "Surfn-Tela-Green",
+    "rev": "bd9fcd67188245a76e15e726c4931cb5d5dd0117",
+    "date": "2026-06-23",
+    "hash": "sha256-U2RPyjfi9ainQJncyuY7YuKcY9SW9dXtv5eqzNBNvpI=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-grey": {
+    "theme": "Surfn-Tela-Grey",
+    "rev": "369ca26917bc843f861350b7d8b0db4dd1eee5d7",
+    "date": "2026-06-23",
+    "hash": "sha256-YiKrxVm4v9KzQ/t86w0qKdhNwgl2IM+estWDP9ME184=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-manjaro": {
+    "theme": "Surfn-Tela-Manjaro",
+    "rev": "451ab36f67cecce19f5ee425e3408b139825d72f",
+    "date": "2026-06-23",
+    "hash": "sha256-vppwujWqqvFE4lwHC0/3vuZW1WUoZQX05mZLipVsFy4=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-nord": {
+    "theme": "Surfn-Tela-Nord",
+    "rev": "702ebd56efff9599650328d2f0805fd197ca3fd3",
+    "date": "2026-06-23",
+    "hash": "sha256-c/P3l+LPlVWUvOb+Une0ht30ROOrVZUYrVyi2uc9GO8=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-orange": {
+    "theme": "Surfn-Tela-Orange",
+    "rev": "673da9e317d6409b130d3d758221f8becb6432dc",
+    "date": "2026-06-23",
+    "hash": "sha256-d8xRF+Q1UpUw9vMpzo4bdu+oI01ELK97a+2kLe30wmE=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-pink": {
+    "theme": "Surfn-Tela-Pink",
+    "rev": "939fbbdba451d25c0391b2c43206b0d05861a880",
+    "date": "2026-06-23",
+    "hash": "sha256-wpkf1GLL/CYp5qaxuY7AvZ2hzjkklrvVrbb42TDRm3Q=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-purple": {
+    "theme": "Surfn-Tela-Purple",
+    "rev": "075625d148df419066a0da3e7ae6621799c5e2a0",
+    "date": "2026-06-23",
+    "hash": "sha256-KI5tn4E80+x+GBWyIpEv0GhZPKpvVPcQ9E1t4tDx1tI=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-red": {
+    "theme": "Surfn-Tela-Red",
+    "rev": "121b9bd6a4ad774bfaaa7830c834438155af0fe1",
+    "date": "2026-06-23",
+    "hash": "sha256-WQ9Mw76xWIi3AM6+Pxb6dTXZdmofcv8HwSsl2llBOLg=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-ubuntu": {
+    "theme": "Surfn-Tela-Ubuntu",
+    "rev": "4bf2d9aed125acbd909c6babc4874e20e75a6865",
+    "date": "2026-06-23",
+    "hash": "sha256-gDZYJABWaxe4b+QVtaa2WRKOLCbfLtkpnmBvGidmS/k=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-tela-yellow": {
+    "theme": "Surfn-Tela-Yellow",
+    "rev": "dd3fe8b04212801aa843233366e9a072e9d99ee8",
+    "date": "2026-06-23",
+    "hash": "sha256-CZGTAv3F25k4fmoV2PF9IRt3sTxUZFgrTEMhADN33ts=",
+    "license": "gpl3Only",
+    "inherits": [
+      "Surfn",
+      "hicolor"
+    ]
+  },
+  "surfn-vertexed": {
+    "theme": "Surfn-Vertexed",
+    "rev": "cfd33046932421beb91d6aa0abf3f1c6eeb77996",
+    "date": "2026-06-23",
+    "hash": "sha256-adH0/pG7FPXaxKeAlD4Z+rNYJLYrDmeWAs6u57Rp6Lg=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "Sardi",
+      "Numix-Circle",
+      "Numix",
+      "Papirus",
+      "Moka",
+      "breeze",
+      "gnome",
+      "hicolor"
+    ]
+  },
+  "surfn-vimix-black": {
+    "theme": "Surfn-Vimix-Black",
+    "rev": "3b936b9c4d344139fba2f5d9c62720727283ad0b",
+    "date": "2026-06-23",
+    "hash": "sha256-Y+K0/E1nRe6BkwNaKpzMBd6xLwXfaibX2eaREm2AuJE=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "Surfn",
+      "Papirus",
+      "Paper",
+      "gnome",
+      "hicolor"
+    ]
+  }
+}

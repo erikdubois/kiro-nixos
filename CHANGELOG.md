@@ -1,5 +1,27 @@
 # Changelog
 
+## 2026.12.30
+
+**What Changed**
+- **All 103 Surfn icon themes are packages in this flake**, also for a NixOS without the Kiro desktop: `surfn`,
+  `surfn-papirus-bluegrey`, `surfn-tela-nord` and so on. The README shows how to install them.
+- **Surfn-Kiro falls back to the Breeze icons again.** Icons that Surfn-Kiro does not have itself were missing on NixOS.
+
+**Technical Details**
+- `pkgs/surfn-themes`: one recipe for all themes. `sources.json` holds the commit, hash, licence and parent themes of each; `update.py`
+  writes it from local clones with git only, no Nix needed.
+- Every package links its parent themes, also those of its parents. Numix, Papirus and other parents outside Surfn are left out:
+  from nixpkgs they bring Qt.
+- `pkgs/breeze-icon-files`: Breeze without its library, so without Qt. `surfn-kiro` is 94 MB with it, against 911 MB with `breeze-icons`.
+- The Surfn packages have a lower priority, so Plasma's own Breeze wins. Otherwise a rebuild printed 108,000 warnings.
+- `surfn-kiro` had `dontFixup`, and that phase links the parent themes.
+- Part of the themes are CC BY-NC-SA 4.0, unfree for nixpkgs: the flake allows them by name.
+- Tested in a VM: all 103 build, and each has the same icons as its repository.
+
+**Files Modified**
+- `flake.nix`, `README.md`, `CHANGELOG.md`, `pkgs/surfn-kiro/package.nix`
+- New: `pkgs/surfn-themes/`, `pkgs/breeze-icon-files/package.nix`
+
 ## 2026.12.26
 
 **What Changed**

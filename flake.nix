@@ -7,7 +7,8 @@
     { self, nixpkgs }:
     let
       systems = [ "x86_64-linux" ];
-      # surfn-kiro is CC BY-NC-SA 4.0, unfree for nixpkgs; allowed by name, nothing else
+      surfnSources = builtins.fromJSON (builtins.readFile ./pkgs/surfn-themes/sources.json);
+      # surfn-kiro and part of the Surfn themes are CC BY-NC-SA 4.0, unfree for nixpkgs; allowed by name, nothing else
       forAllSystems =
         f:
         nixpkgs.lib.genAttrs systems (
@@ -18,7 +19,10 @@
               config.allowUnfreePackages = [
                 "surfn-kiro"
                 "kiro-atelier-wallpapers"
-              ];
+              ]
+              ++ builtins.filter (name: surfnSources.${name}.license == "cc-by-nc-sa-40") (
+                builtins.attrNames surfnSources
+              );
             }
           )
         );
@@ -46,6 +50,8 @@
           "kiro-system-files"
           "archlinux-logout"
         ] (name: pkgs.callPackage ./pkgs/${name}/package.nix { })
+        # surfn, surfn-papirus-bluegrey, surfn-tela-nord, ...: all Surfn icon themes
+        // pkgs.callPackages ./pkgs/surfn-themes { }
         // {
           default = self.packages.${pkgs.stdenv.hostPlatform.system}.ohmychadwm;
         }
