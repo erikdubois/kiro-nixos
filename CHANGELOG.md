@@ -6,11 +6,14 @@
 - **All 103 Surfn icon themes are packages in this flake**, also for a NixOS without the Kiro desktop: `surfn`,
   `surfn-papirus-bluegrey`, `surfn-tela-nord` and so on. The README shows how to install them, on
   Kiro-NixOS and on any other NixOS.
+- **The Arc GTK theme in 55 more colours**: `kiro-arc-casablanca`, `kiro-arc-slate-grey` and so on, next to `kiro-arc-dawn`.
 - **Surfn-Kiro falls back to the Breeze icons again.** Icons that Surfn-Kiro does not have itself were missing on NixOS.
 - **Updating works with the newest NixOS packages again.** NixOS dropped Redshift; the night light in the Ohmychadwm menu now uses
   Gammastep. Insync builds again too.
 
 **Technical Details**
+- `pkgs/arc-themes`: one recipe with a list of colours, all from the `kiro-arc-themes` repository. Tested in a VM: all 55 build and have the
+  same files as the repository.
 - `pkgs/ohmychadwm`: `gammastep` in place of `redshift`, and `nixos-menu.sh` has its own night light. That file is read from the
   system, so it also reaches users with an older copy of the menu in their home folder.
 - `modules/kiro-app-groups.nix`: Insync ships a damaged debug file that the newer `patchelf` refuses; it is deleted before that step.
@@ -28,7 +31,7 @@
 **Files Modified**
 - `flake.nix`, `README.md`, `CHANGELOG.md`, `pkgs/surfn-kiro/package.nix`, `pkgs/ohmychadwm/package.nix`, `pkgs/ohmychadwm/nixos-menu.sh`,
   `modules/kiro-app-groups.nix`
-- New: `pkgs/surfn-themes/`, `pkgs/breeze-icon-files/package.nix`
+- New: `pkgs/arc-themes/default.nix`, `pkgs/surfn-themes/`, `pkgs/breeze-icon-files/package.nix`
 
 ## 2026.12.26
 

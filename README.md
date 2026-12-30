@@ -13,10 +13,11 @@ The packages and modules an installed Kiro-NixOS updates from. Your system finds
   `sudo nixos-rebuild switch --flake /etc/nixos`. The names of the Kiro apps you can leave out are in
   [modules/kiro-app-groups.nix](modules/kiro-app-groups.nix).
 
-## Surfn icons and Arc-Dawn on any NixOS
+<a name="surfn-icons-and-arc-dawn-on-any-nixos"></a>
+## Surfn icons and Arc themes on any NixOS
 
-All 103 Surfn icon themes are packages in this flake, also for a NixOS without the Kiro desktop. Each one brings the themes
-it builds on.
+All 103 Surfn icon themes and the Arc GTK theme in 56 colours are packages in this flake, also for a NixOS without the Kiro
+desktop. Each icon theme brings the themes it builds on.
 
 **On Kiro-NixOS**, add one line to `/etc/nixos/flake.nix`, under `./configuration.nix`:
 
@@ -44,12 +45,13 @@ And in `configuration.nix`, which starts with `{ inputs, pkgs, ... }:`
 environment.systemPackages = with inputs.kiro-nixos.packages.x86_64-linux; [
   surfn-papirus-bluegrey
   surfn-papirus-casablanca
-  kiro-arc-dawn
+  kiro-arc-casablanca
 ];
 ```
 
 The names are those of the repositories: `surfn`, `surfn-kiro`, `surfn-arc-breeze`, `surfn-tela-nord`, `surfn-mint-y-teal`
-and so on. The full list: `nix flake show github:erikdubois/kiro-nixos`. The original Arc theme is in nixpkgs: `arc-theme`.
+and so on. The Arc colours start with `kiro-arc-`: `kiro-arc-casablanca`, `kiro-arc-slate-grey`, `kiro-arc-dawn`. Each brings its
+light and dark versions. The full list: `nix flake show github:erikdubois/kiro-nixos`. The original Arc theme is in nixpkgs: `arc-theme`.
 
 ## Change the kernel
 

@@ -52,6 +52,8 @@
         ] (name: pkgs.callPackage ./pkgs/${name}/package.nix { })
         # surfn, surfn-papirus-bluegrey, surfn-tela-nord, ...: all Surfn icon themes
         // pkgs.callPackages ./pkgs/surfn-themes { }
+        # kiro-arc-aqua, kiro-arc-casablanca, ...: the Arc theme in 55 colours
+        // pkgs.callPackages ./pkgs/arc-themes { }
         // {
           default = self.packages.${pkgs.stdenv.hostPlatform.system}.ohmychadwm;
         }
