@@ -8,6 +8,13 @@ let
     inherit id name mb;
     package = pkgs.${id};
   };
+  # Insync ships a damaged debug file that patchelf in nixpkgs of December 2026 refuses. Remove this when pkgs.insync builds again.
+  insync = pkgs.insync.override {
+    stdenvNoCC = pkgs.stdenvNoCC // {
+      mkDerivation =
+        args: pkgs.stdenvNoCC.mkDerivation (args // { preFixup = "find $out -name '*.debug' -delete"; });
+    };
+  };
 in
 [
   {
@@ -29,7 +36,7 @@ in
       (app "shortwave" "Shortwave" 20)
       (app "qbittorrent" "qBittorrent" 34)
       (app "filezilla" "FileZilla" 59)
-      (app "insync" "Insync" 425)
+      (app "insync" "Insync" 425 // { package = insync; })
     ];
   }
   {

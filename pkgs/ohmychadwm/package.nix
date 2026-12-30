@@ -58,11 +58,11 @@
   xfce4-power-manager,
   # programs the keys, the menu and its scripts call
   fzf,
+  gammastep,
   gettext,
   libnotify,
   psmisc,
   pulseaudio,
-  redshift,
   simplescreenrecorder,
   util-linux,
   # keybinding and menu tools (PKGBUILD optdepends and the ATT ohmychadwm list)
@@ -126,11 +126,11 @@ let
     xfce4-clipman-plugin
     xfce4-power-manager
     fzf
+    gammastep # night light, see nixos-menu.sh
     gettext
     libnotify
     psmisc
     pulseaudio # pactl
-    redshift
     simplescreenrecorder
     util-linux # flock
     arandr

@@ -7,8 +7,14 @@
   `surfn-papirus-bluegrey`, `surfn-tela-nord` and so on. The README shows how to install them, on
   Kiro-NixOS and on any other NixOS.
 - **Surfn-Kiro falls back to the Breeze icons again.** Icons that Surfn-Kiro does not have itself were missing on NixOS.
+- **Updating works with the newest NixOS packages again.** NixOS dropped Redshift; the night light in the Ohmychadwm menu now uses
+  Gammastep. Insync builds again too.
 
 **Technical Details**
+- `pkgs/ohmychadwm`: `gammastep` in place of `redshift`, and `nixos-menu.sh` has its own night light. That file is read from the
+  system, so it also reaches users with an older copy of the menu in their home folder.
+- `modules/kiro-app-groups.nix`: Insync ships a damaged debug file that the newer `patchelf` refuses; it is deleted before that step.
+- Tested in a VM with nixos-unstable of 2026-12-28: the complete system with all apps builds and starts, and the night light goes on and off.
 - `pkgs/surfn-themes`: one recipe for all themes. `sources.json` holds the commit, hash, licence and parent themes of each; `update.py`
   writes it from local clones with git only, no Nix needed.
 - Every package links its parent themes, also those of its parents. Numix, Papirus and other parents outside Surfn are left out:
@@ -20,7 +26,8 @@
 - Tested in a VM: all 103 build, and each has the same icons as its repository.
 
 **Files Modified**
-- `flake.nix`, `README.md`, `CHANGELOG.md`, `pkgs/surfn-kiro/package.nix`
+- `flake.nix`, `README.md`, `CHANGELOG.md`, `pkgs/surfn-kiro/package.nix`, `pkgs/ohmychadwm/package.nix`, `pkgs/ohmychadwm/nixos-menu.sh`,
+  `modules/kiro-app-groups.nix`
 - New: `pkgs/surfn-themes/`, `pkgs/breeze-icon-files/package.nix`
 
 ## 2026.12.26

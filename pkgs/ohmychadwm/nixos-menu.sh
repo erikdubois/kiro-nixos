@@ -95,6 +95,23 @@ show_restart_hardware_menu() {
     esac
 }
 
+# nixpkgs dropped redshift; gammastep takes the same options
+_toggle_nightlight() {
+    local state_file="${HOME}/.local/state/ohmychadwm/toggles/nightlight-on"
+    mkdir -p "$(dirname "$state_file")"
+    pkill gammastep
+    if [[ -f "$state_file" ]]; then
+        rm -f "$state_file"
+        gammastep -m randr -x &>/dev/null
+        notify-send "$(_t "Night light")" "$(_t "Disabled")"
+    else
+        touch "$state_file"
+        gammastep -m randr -P -O 4000 &>/dev/null &
+        disown
+        notify-send "$(_t "Night light")" "$(_t "Enabled (4000K)")"
+    fi
+}
+
 # without auto-lock: it needs xautolock, which is not installed, and said "Enabled" anyway
 show_toggle_menu() {
     local nightlight picom fastcompmgr
