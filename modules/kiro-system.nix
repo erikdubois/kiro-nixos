@@ -109,6 +109,15 @@ in
           enable = lib.mkDefault true;
           nssmdns4 = lib.mkDefault true;
         };
+        # NetworkManager's resolvconf hook sends avahi a SIGHUP. When that comes while avahi is starting, it dies without an
+        # error and its pid file blocks every later start.
+        systemd.services.avahi-daemon = lib.mkIf config.services.avahi.enable {
+          serviceConfig = {
+            ExecStartPre = "+${pkgs.coreutils}/bin/rm -f /run/avahi-daemon/pid";
+            Restart = lib.mkDefault "always";
+            RestartSec = lib.mkDefault 1;
+          };
+        };
         # NixOS already runs fstrim.timer, systemd-timesyncd, logrotate and its own firewall by default
         services.fstrim.enable = lib.mkDefault true;
         # NixOS gives every desktop text-to-speech with 676 MB of voices; one voice per language, as on its own ISO

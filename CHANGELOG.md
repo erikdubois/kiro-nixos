@@ -11,8 +11,13 @@
 - **Surfn-Kiro falls back to the Breeze icons again.** Icons that Surfn-Kiro does not have itself were missing on NixOS.
 - **Updating works with the newest NixOS packages again.** NixOS dropped Redshift; the night light in the Ohmychadwm menu now uses
   Gammastep. Insync builds again too.
+- **Network printers and other computers are always found.** Now and then the service that finds them (avahi) stopped while the computer was
+  starting and stayed off until the next restart. `kes` and every rebuild then ended with an error, although the change went through.
 
 **Technical Details**
+- `modules/kiro-system.nix`: NetworkManager's resolvconf hook sends avahi a SIGHUP; during its start that kills it and its pid file blocks every
+  later start. The pid file now goes before each start and the service restarts itself. Provoked in a VM: killed at start 4 of 5 times,
+  0 of those came back without the fix, all of them with it.
 - The six pictures in the README are on kiroproject.be, not in this repository: every system that updates downloads the repository.
 - `pkgs/arc-themes`: one recipe with a list of colours, all from the `kiro-arc-themes` repository. Tested in a VM: all 55 build and have the
   same files as the repository.
@@ -35,7 +40,7 @@
 
 **Files Modified**
 - `flake.nix`, `README.md`, `CHANGELOG.md`, `pkgs/surfn-kiro/package.nix`, `pkgs/ohmychadwm/package.nix`, `pkgs/ohmychadwm/nixos-menu.sh`,
-  `modules/kiro-app-groups.nix`
+  `modules/kiro-app-groups.nix`, `modules/kiro-system.nix`
 - New: `pkgs/arc-themes/default.nix`, `pkgs/celestial-themes/default.nix`, `pkgs/neo-candy-themes/`, `pkgs/surfn-themes/`, `pkgs/breeze-icon-files/package.nix`
 
 ## 2026.12.26
