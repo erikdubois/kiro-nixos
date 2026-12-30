@@ -7,8 +7,10 @@
     { self, nixpkgs }:
     let
       systems = [ "x86_64-linux" ];
-      surfnSources = builtins.fromJSON (builtins.readFile ./pkgs/surfn-themes/sources.json);
-      # surfn-kiro and part of the Surfn themes are CC BY-NC-SA 4.0, unfree for nixpkgs; allowed by name, nothing else
+      iconSources =
+        builtins.fromJSON (builtins.readFile ./pkgs/surfn-themes/sources.json)
+        // builtins.fromJSON (builtins.readFile ./pkgs/neo-candy-themes/sources.json);
+      # surfn-kiro and part of the Surfn and neo-candy themes are CC BY-NC-SA 4.0, unfree for nixpkgs; allowed by name, nothing else
       forAllSystems =
         f:
         nixpkgs.lib.genAttrs systems (
@@ -20,8 +22,8 @@
                 "surfn-kiro"
                 "kiro-atelier-wallpapers"
               ]
-              ++ builtins.filter (name: surfnSources.${name}.license == "cc-by-nc-sa-40") (
-                builtins.attrNames surfnSources
+              ++ builtins.filter (name: iconSources.${name}.license == "cc-by-nc-sa-40") (
+                builtins.attrNames iconSources
               );
             }
           )
@@ -54,6 +56,10 @@
         // pkgs.callPackages ./pkgs/surfn-themes { }
         # kiro-arc-aqua, kiro-arc-casablanca, ...: the Arc theme in 55 colours
         // pkgs.callPackages ./pkgs/arc-themes { }
+        # celestial-sea, celestial-night-owl, ...: another GTK theme, in 66 colours
+        // pkgs.callPackages ./pkgs/celestial-themes { }
+        # neo-candy-icons, neo-candy-papirus-red, ...: all neo-candy icon themes
+        // pkgs.callPackages ./pkgs/neo-candy-themes { }
         // {
           default = self.packages.${pkgs.stdenv.hostPlatform.system}.ohmychadwm;
         }

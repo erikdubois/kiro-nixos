@@ -7,6 +7,7 @@
   `surfn-papirus-bluegrey`, `surfn-tela-nord` and so on. The README shows how to install them, on
   Kiro-NixOS and on any other NixOS.
 - **The Arc GTK theme in 55 more colours**: `kiro-arc-casablanca`, `kiro-arc-slate-grey` and so on, next to `kiro-arc-dawn`.
+- **All 97 neo-candy icon themes and the Celestial GTK theme in 66 colours**: `neo-candy-icons`, `neo-candy-papirus-red`, `celestial-sea` and so on.
 - **Surfn-Kiro falls back to the Breeze icons again.** Icons that Surfn-Kiro does not have itself were missing on NixOS.
 - **Updating works with the newest NixOS packages again.** NixOS dropped Redshift; the night light in the Ohmychadwm menu now uses
   Gammastep. Insync builds again too.
@@ -15,6 +16,9 @@
 - The six pictures in the README are on kiroproject.be, not in this repository: every system that updates downloads the repository.
 - `pkgs/arc-themes`: one recipe with a list of colours, all from the `kiro-arc-themes` repository. Tested in a VM: all 55 build and have the
   same files as the repository.
+- `pkgs/neo-candy-themes`: made with the recipe of `pkgs/surfn-themes` and its own list (`update.py FOLDER neo-candy`). `pkgs/celestial-themes`: like Arc, without the
+  Plasma files. Tested in a VM: all 163 build and have the same files as their repositories.
+- `neo-candy-icons-light` takes 425 status icons from `/usr/share/icons/breeze`, a path NixOS does not have: these links now go to the Breeze in the package.
 - `pkgs/ohmychadwm`: `gammastep` in place of `redshift`, and `nixos-menu.sh` has its own night light. That file is read from the
   system, so it also reaches users with an older copy of the menu in their home folder.
 - `modules/kiro-app-groups.nix`: Insync ships a damaged debug file that the newer `patchelf` refuses; it is deleted before that step.
@@ -32,7 +36,7 @@
 **Files Modified**
 - `flake.nix`, `README.md`, `CHANGELOG.md`, `pkgs/surfn-kiro/package.nix`, `pkgs/ohmychadwm/package.nix`, `pkgs/ohmychadwm/nixos-menu.sh`,
   `modules/kiro-app-groups.nix`
-- New: `pkgs/arc-themes/default.nix`, `pkgs/surfn-themes/`, `pkgs/breeze-icon-files/package.nix`
+- New: `pkgs/arc-themes/default.nix`, `pkgs/celestial-themes/default.nix`, `pkgs/neo-candy-themes/`, `pkgs/surfn-themes/`, `pkgs/breeze-icon-files/package.nix`
 
 ## 2026.12.26
 

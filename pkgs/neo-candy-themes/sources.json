@@ -1,0 +1,1082 @@
+{
+  "neo-candy-arc-breeze": {
+    "theme": "neo-candy-arc-breeze",
+    "rev": "128c2e88791e6ac40f400dfbbd568fce056e0858",
+    "date": "2026-06-23",
+    "hash": "sha256-9fGp+uI4d/2vg/SST19LLEvnBYxA1l3S436X1lVlItY=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-arch-blue": {
+    "theme": "neo-candy-arch-blue",
+    "rev": "f5c88c2c675ec8a6bf48bd210e9ba32df3272d8c",
+    "date": "2026-06-23",
+    "hash": "sha256-/vqNjmkVWq87uADPGzlFUFr0YZDp500sb2ErjvqeyOA=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-breeze-arc": {
+    "theme": "neo-candy-breeze-arc",
+    "rev": "bb317eabffd9aa3be862767d2d39ce1d8426fef0",
+    "date": "2026-06-23",
+    "hash": "sha256-x6r42NU6fEbTTg+ypoSuu3nZKdgF3+1o8IiXOwmmzXI=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-breeze-dark": {
+    "theme": "neo-candy-breeze-dark",
+    "rev": "1c301860a1cb483e00375fdd421539a228da741f",
+    "date": "2026-06-23",
+    "hash": "sha256-Le+8CZu9unupGC7uGSS8V80oFQHr/I9Pu7DIP4YE7mU=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-dracul": {
+    "theme": "neo-candy-dracul",
+    "rev": "4ff864f913298d40dcf614c2b3e742b8bae0a721",
+    "date": "2026-06-23",
+    "hash": "sha256-d004TPlK3mLsMVi6t54h+xecsZnw4/VBpJM+JISa0sw=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-aqua": {
+    "theme": "neo-candy-horst-aqua",
+    "rev": "fc711cdbc778eba42a2502a4de041f9a235679c2",
+    "date": "2026-06-24",
+    "hash": "sha256-zPzaY30CSkfDCzzG4B4merIeafzJQO9LGtwTzlkxzhQ=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-blue": {
+    "theme": "neo-candy-horst-blue",
+    "rev": "2139f353a9669a4fb4c0dacf236bcb7e9f52fce4",
+    "date": "2026-06-24",
+    "hash": "sha256-6aBDwr+oHSXln32h26Tqwk7dVIVxFJlz/U8zM+keKKc=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-brown": {
+    "theme": "neo-candy-horst-brown",
+    "rev": "01be20b6a510be5bf8729c617429a15dd6d4f6c0",
+    "date": "2026-06-24",
+    "hash": "sha256-nRXJqoBUUTd1eSy+trut3jAOx3gl1TFczYlxpkeUS8c=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-casablanca": {
+    "theme": "neo-candy-horst-casablanca",
+    "rev": "677f5c7c9453114f39a466c0341c28e14037365d",
+    "date": "2026-06-24",
+    "hash": "sha256-ljYz6Qly9XZ+TJK2rHues9XyOAAcN9z3nVk4spdU59U=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-dark-blue": {
+    "theme": "neo-candy-horst-dark-blue",
+    "rev": "107aac4f2800e03e60800331fdf9e4b695745c08",
+    "date": "2026-06-24",
+    "hash": "sha256-e4R6AIM64uXAOro3HEM95NmOIOK5V9kX28xQmFxmirE=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-green": {
+    "theme": "neo-candy-horst-green",
+    "rev": "b89002edc8cd12c3b757c684d4c7818d40998dc3",
+    "date": "2026-06-24",
+    "hash": "sha256-AFHlRnEMhH6P/DCdU0XhDP08+u91G1kEUi+KkKd0S0o=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-grey": {
+    "theme": "neo-candy-horst-grey",
+    "rev": "9d58aee50611ae413da86d52deed630011b39688",
+    "date": "2026-06-24",
+    "hash": "sha256-kHsmBTm1VjgJtn1LFWJkSH/PgTOr03XU39eivnUJgPk=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-lilac": {
+    "theme": "neo-candy-horst-lilac",
+    "rev": "2e7c68a6cba37b94b1a02c2b6ec9a057fa6b89fa",
+    "date": "2026-06-24",
+    "hash": "sha256-n2p8SZaDOQOXp0dyCyTXXKmCJoOW2CzNZPAC5iKvPh0=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-orange": {
+    "theme": "neo-candy-horst-orange",
+    "rev": "2fddaee86711bd6a83b0b7443a6bd19b913eeb5d",
+    "date": "2026-06-24",
+    "hash": "sha256-oYNW4XfoglJkCfiE1pCZiytgC2awT305U7cgNybfMbA=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-pink": {
+    "theme": "neo-candy-horst-pink",
+    "rev": "2ffc01c1684fa6808815d934d2023821a729cd49",
+    "date": "2026-06-24",
+    "hash": "sha256-9c84qa8o8YTwg1fI990BuHxqMhgAB1CVifwxKl8ru+0=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-purple": {
+    "theme": "neo-candy-horst-purple",
+    "rev": "6f7049af06c1506d98dd462a8b5e5e2e37f7393d",
+    "date": "2026-06-24",
+    "hash": "sha256-gLyR30wpWoelmzaYhx7Y8SnkTdOw6iUSjNJD1mB4MOU=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-red": {
+    "theme": "neo-candy-horst-red",
+    "rev": "8192fc98cadc8d762130935acec8277b6d139e74",
+    "date": "2026-06-24",
+    "hash": "sha256-sBV7vTbL+uptCQhSkFI7/46b5GwPf1pnXg5vPJ3fIZ0=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-sand": {
+    "theme": "neo-candy-horst-sand",
+    "rev": "29fb9667e7c86e4ce43510beb7df1fa174c9d68a",
+    "date": "2026-06-24",
+    "hash": "sha256-OisQhG6oySKAVz2y1P1kN5AT6Hik392KYqTcWI0WZ20=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-teal": {
+    "theme": "neo-candy-horst-teal",
+    "rev": "8d522226af9595506365c7203a5c2501fdde677a",
+    "date": "2026-06-24",
+    "hash": "sha256-sO/set5eI5BGb5NRVA8klZn/Tqdxf/sbTpLZyRhZjKs=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-horst-yellow": {
+    "theme": "neo-candy-horst-yellow",
+    "rev": "75bd6a2565efe3df51178b8a335939629db810fa",
+    "date": "2026-06-24",
+    "hash": "sha256-Z4ngOu2KOHciSSQnMFX+YOctiMd+RCnPYtfb/xJiCHA=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-icons": {
+    "theme": "neo-candy-icons",
+    "bundled": [
+      "al-beautyline",
+      "al-candy-icons",
+      "or-beautyline-garuda",
+      "or-beautyline",
+      "or-candy-icons"
+    ],
+    "rev": "01e24ff54481f254a1b5cec5a03f76538d08d638",
+    "date": "2026-12-24",
+    "hash": "sha256-S4cCo2s2hTjuMENUOOw7rFTK7HtCAsVyNrMPMXERh5w=",
+    "license": "gpl3Only",
+    "inherits": [
+      "al-beautyline",
+      "or-beautyline",
+      "or-beautyline-garuda",
+      "al-candy-icons",
+      "or-candy-icons",
+      "breeze-dark",
+      "breeze"
+    ]
+  },
+  "neo-candy-icons-light": {
+    "theme": "neo-candy-icons-light",
+    "rev": "6c023291899a8866a8d64ad43114fc6fee7bb8ff",
+    "date": "2026-12-24",
+    "hash": "sha256-7LpzV8tC5600QtNsfF05BKvJ9i9/v9bmZUpONLhkEF8=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "breeze",
+      "hicolor"
+    ]
+  },
+  "neo-candy-luv": {
+    "theme": "neo-candy-luv",
+    "rev": "e62d9b38cb205f2fb7948fdddd9d1b43c8d329c0",
+    "date": "2026-06-23",
+    "hash": "sha256-xCCskDhFymRr3wlixGgoHZ0up1g4LhvHKe84TbeyvG0=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-luv-red": {
+    "theme": "neo-candy-luv-red",
+    "rev": "4e89f89ea298682daeb7128f48f4c35d1270aee5",
+    "date": "2026-06-23",
+    "hash": "sha256-DTeYNuhipId2AXEQZRgWV8e6te6U9i155K3umxR5GhQ=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-majestic": {
+    "theme": "neo-candy-majestic",
+    "rev": "c6b9c2fa76db5607461681e3fbcaa03e2e581aae",
+    "date": "2026-06-23",
+    "hash": "sha256-roAAzCHS4Mzkq/2JnjBexveUHQK7kn7fqkKjKB1c0vM=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-x-aqua": {
+    "theme": "neo-candy-mint-x-aqua",
+    "rev": "fc0ddb465be81baf622f94f004c8655e496e850b",
+    "date": "2026-06-23",
+    "hash": "sha256-lNUSoCphEfg0vBKbtg+dPTg3lm8Pu7ZGXA41++ANRrY=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-x-blue": {
+    "theme": "neo-candy-mint-x-blue",
+    "rev": "9f624b7cade7abf79fe3346f7f5d300092c27dc0",
+    "date": "2026-06-23",
+    "hash": "sha256-xSm7dNeuzUUCKHmS8gl8lYd1jIQjfi46nV7IEy2SGtg=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-x-brown": {
+    "theme": "neo-candy-mint-x-brown",
+    "rev": "1f1b61083afc7993eaad461c9a48e1da8ee11867",
+    "date": "2026-06-23",
+    "hash": "sha256-FW4la4NToLi+hV3JkHfMdy5MnENcwiQjXTuTA4echdo=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-x-grey": {
+    "theme": "neo-candy-mint-x-grey",
+    "rev": "4e4e193c15d2b64b2f53c59db38b52d4ea18ae88",
+    "date": "2026-06-23",
+    "hash": "sha256-1k9p2js9AHEywN01s8iYI758n+Gx0XI4yaP06mXfp1k=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-x-orange": {
+    "theme": "neo-candy-mint-x-orange",
+    "rev": "16eb82e8263cbdca33e5e672f5896b2632ff94f7",
+    "date": "2026-06-23",
+    "hash": "sha256-/fK7c6h2xZpPgLwmzu/00uUruF7X/g+eiH3FCZ/qVkA=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-x-pink": {
+    "theme": "neo-candy-mint-x-pink",
+    "rev": "7c03431e8ec7d057b706b7711f88839b34a3b71f",
+    "date": "2026-06-23",
+    "hash": "sha256-znlYiB1pvXG7Lbs3xxb1ZayD3lv4ZaON/v5XRBroRZg=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-x-purple": {
+    "theme": "neo-candy-mint-x-purple",
+    "rev": "4b7167b8dc769ffc1510594b3514d86aedcb634c",
+    "date": "2026-06-23",
+    "hash": "sha256-n7hK15yPSlseTQ+pb7WQhalREdJPPO5iOfTScwme/IQ=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-x-red": {
+    "theme": "neo-candy-mint-x-red",
+    "rev": "7aed8e6d8dccb1537e46080323349b745d7028af",
+    "date": "2026-06-23",
+    "hash": "sha256-uqrAWOxvdd2TMNlZNdbLAZZLFDHwsGaSYlIRA95J22U=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-x-sand": {
+    "theme": "neo-candy-mint-x-sand",
+    "rev": "6029782b507b746ad0518c670376e675015d8fe5",
+    "date": "2026-06-23",
+    "hash": "sha256-gGM72TJMPO9O22wHTYYYqPkHZiC20PumiT3wPvtwLAk=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-x-teal": {
+    "theme": "neo-candy-mint-x-teal",
+    "rev": "e69577349c7b3fed2d23f5a9c74811f5217fb2a6",
+    "date": "2026-06-23",
+    "hash": "sha256-h3R8b8HIV79Y8cenJTnvd4pEshSb7ts441kuqTpLQxY=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-x-yellow": {
+    "theme": "neo-candy-mint-x-yellow",
+    "rev": "ef371377d288af0d753a33e2c8470131d8d9b39c",
+    "date": "2026-06-23",
+    "hash": "sha256-xmiuhTwArvLG7fkydrM8m3GAm1kCYMDXpRCx2KCnHKs=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-y-aqua": {
+    "theme": "neo-candy-mint-y-aqua",
+    "rev": "62137770214eebc92d0f60102c36f810afc68227",
+    "date": "2026-06-23",
+    "hash": "sha256-kWz9uUtStP09U9HFtdGKT8kbP8n2lZrPPTA25bd/5Iw=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-y-blue": {
+    "theme": "neo-candy-mint-y-blue",
+    "rev": "932078ea0ee4ad0be8165275af7b36bdfe1e1207",
+    "date": "2026-06-23",
+    "hash": "sha256-IIB6EjGev4UdsZ6Pcp2AwQXnJwvK/EZ9hT+93Q+t6zY=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-y-cyan": {
+    "theme": "neo-candy-mint-y-cyan",
+    "rev": "1b2894dc16a4fd55c48416cb591db61734dd20bb",
+    "date": "2026-06-23",
+    "hash": "sha256-HJR65wTqdl9hFGf+8NPnDz1KvT0aUBqfW0EIxKyH2fM=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-y-grey": {
+    "theme": "neo-candy-mint-y-grey",
+    "rev": "29c5a09d4ac5eadb431e5338ce023e9fefbf285b",
+    "date": "2026-06-23",
+    "hash": "sha256-Nb+fnRhacC1UGWz/A6GAwFS4hhGd2HLSJe1QtEgLMpQ=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-y-navy": {
+    "theme": "neo-candy-mint-y-navy",
+    "rev": "f7b7229683b7ac222680c5ece98f5911d8ea0127",
+    "date": "2026-06-23",
+    "hash": "sha256-1q7pF+JR4yJNhFgRt4LBSLggGmgW9t9FNpbt906DdU8=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-y-orange": {
+    "theme": "neo-candy-mint-y-orange",
+    "rev": "d679df51704f33771645b210fb71a36d99a3ddec",
+    "date": "2026-06-23",
+    "hash": "sha256-Leqjlm0pje2fodvgZHG5HvEJc2hjm8PWVfmHL6fr3Iw=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-y-pink": {
+    "theme": "neo-candy-mint-y-pink",
+    "rev": "e68eb4b5d44532f4c4f62c48816204bf624f8596",
+    "date": "2026-06-23",
+    "hash": "sha256-glIchAWYwLWluzcOMDQqNROx+9JjbxsZBi6eDrDZCec=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-y-purple": {
+    "theme": "neo-candy-mint-y-purple",
+    "rev": "a97b9be506fc4a41052fd25b1c8551d0366e7104",
+    "date": "2026-06-23",
+    "hash": "sha256-wMu9OsCnURl99/Maru2WPBm/rDvWOrdI0NpWRm7SuEo=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-y-red": {
+    "theme": "neo-candy-mint-y-red",
+    "rev": "b607b2e1edf7eb3adda618f9fd417be10f8b1985",
+    "date": "2026-06-23",
+    "hash": "sha256-wsxejylHt6/1HzJN0OKqE27NGREmcwTBAo4kSfw3ya8=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-y-sand": {
+    "theme": "neo-candy-mint-y-sand",
+    "rev": "b44def3a07f8e20e9e8644797a432aff7e897de4",
+    "date": "2026-06-23",
+    "hash": "sha256-v6k/SZq+HpzvdPTLfbofcmr3IPzgMNAULS+zrfAh/8g=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-y-teal": {
+    "theme": "neo-candy-mint-y-teal",
+    "rev": "27830a91ad69e9ab5e9a833586a34938b9b6739f",
+    "date": "2026-06-23",
+    "hash": "sha256-MCcnyRnEQV1wRJ3MicN/3vUyKBOVaS5WxxniODNLCQ8=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-mint-y-yaru": {
+    "theme": "neo-candy-mint-y-yaru",
+    "rev": "1f725402914c664f113cc85c688fce0a3cf266e4",
+    "date": "2026-06-23",
+    "hash": "sha256-z+RNpucWoTmYOgtEgjrm8t8NJsaLVObtesf6g3Y6cMo=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-numix": {
+    "theme": "neo-candy-numix",
+    "rev": "821950e089135e99c6147f6ea0b304cc85b5c5db",
+    "date": "2026-06-23",
+    "hash": "sha256-wMFl9Tntdkm1tV4v1OlNLsxYjjwv8o3kfr/do9WGO+A=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-numix-misty": {
+    "theme": "neo-candy-numix-misty",
+    "rev": "984660b8ed185395d61b116566a2979f57d9b291",
+    "date": "2026-06-23",
+    "hash": "sha256-EeCte71wCaRW+i53VrfYW3e0qGvvtZ4AoHzyWyxskbk=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-numix-polo": {
+    "theme": "neo-candy-numix-polo",
+    "rev": "3f9e690a44d545fefa6fbc9e7c43a9b0201e2ccc",
+    "date": "2026-06-23",
+    "hash": "sha256-9xpD0TApA6GsUyG9taiVE7dcmsazUGQC2yzVTFo8URY=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-numixs": {
+    "theme": "neo-candy-numixs",
+    "rev": "f7a85e423cb7d79c426c3da6a97c90d068b3b960",
+    "date": "2026-06-23",
+    "hash": "sha256-z6mI9brqJbQKq52FPNJC0olqbbMA4bRGJU9pq8xE83w=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-orange": {
+    "theme": "neo-candy-orange",
+    "rev": "e15c6fb7cc74cd1ff29c66d2571e5bb223f6df76",
+    "date": "2026-06-23",
+    "hash": "sha256-5HJh53XGnMdfxOMf+E6ZaIcTBZc8SQel1JFNCziLX4w=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-adwaita": {
+    "theme": "neo-candy-papirus-adwaita",
+    "rev": "407ae08001de8819dac3a2186758a9df68c7dfb3",
+    "date": "2026-06-27",
+    "hash": "sha256-J/3Bf6zxGDuWcMTOT+ZoTY5CcdIoSo57KYG1xNXS2ho=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-black": {
+    "theme": "neo-candy-papirus-black",
+    "rev": "d8b8b06bc8dfbf252cad5eb323199ece59beeb4a",
+    "date": "2026-06-27",
+    "hash": "sha256-X+rE8j8NVYcDx7COlUCVBqZOUiQyJ7+HKI7Pwoe0WnE=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-blue": {
+    "theme": "neo-candy-papirus-blue",
+    "rev": "c6916d70e9d19fd763118abefee549301b326902",
+    "date": "2026-06-27",
+    "hash": "sha256-jKQzPg9B/EFcjGIz7yE6aweN++n35n5TOTfT6n3si3U=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-bluegrey": {
+    "theme": "neo-candy-papirus-bluegrey",
+    "rev": "7b23eed6195b658bd0c4ba97a434c4265a83ee12",
+    "date": "2026-06-27",
+    "hash": "sha256-PNDOGSDLIPqzVXJo7zlWF0m+OIZGQrYIGEdnTaEoztY=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-breeze": {
+    "theme": "neo-candy-papirus-breeze",
+    "rev": "40919954179d1a8a24c257d0b3bec38cc8fe7cd0",
+    "date": "2026-06-27",
+    "hash": "sha256-vRGbsWCeOJe/dtvcrzJb+Ib5w7d6ymdt7AnbyXk5qx0=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-brown": {
+    "theme": "neo-candy-papirus-brown",
+    "rev": "d15d43aaead79dda1ba5645b4f979ebb61e94a8a",
+    "date": "2026-06-27",
+    "hash": "sha256-iWhwfAq1FbSqb4gYEKr/sHubAyKml+eE3mgbFe230RM=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-carmine": {
+    "theme": "neo-candy-papirus-carmine",
+    "rev": "cce2f6b21c958e33dc69fceff5b3193bd74734e7",
+    "date": "2026-06-27",
+    "hash": "sha256-qWVUCjDPjuzk94qrImKcNV1Os69S6veKb0LcmhYP984=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-casablanca": {
+    "theme": "neo-candy-papirus-casablanca",
+    "rev": "81915ef20cbada936854c19cdb1a17dee7f150fa",
+    "date": "2026-06-27",
+    "hash": "sha256-S3WWqG20/cwoVommXuvFzvlZicwiInZX9gI09kGZCyk=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-cyan": {
+    "theme": "neo-candy-papirus-cyan",
+    "rev": "9bef85278c7856f91acbca1c159466d3909d34d3",
+    "date": "2026-06-27",
+    "hash": "sha256-3HGH6N8l0HQwA1JDIfn8++4ziUzvcPbAcHZow2zYoug=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-darkcyan": {
+    "theme": "neo-candy-papirus-darkcyan",
+    "rev": "616961e1f5f7b78bfd3272030f85ff360aa44f7e",
+    "date": "2026-06-27",
+    "hash": "sha256-I3HMUGuYmCx3tRxzYQ993D5YsnE4X8PMNU7ZxRSJDlY=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-deeporange": {
+    "theme": "neo-candy-papirus-deeporange",
+    "rev": "016c2a3509328f8c9c2c50b17a1125e0c1bcb67b",
+    "date": "2026-06-27",
+    "hash": "sha256-bRktzdxUkWB2aYV1UW3KXOaBUFBPuaS7RQuDnBSYvpg=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-green": {
+    "theme": "neo-candy-papirus-green",
+    "rev": "46a137d27018017e97b73a20061e318e66ac8166",
+    "date": "2026-06-27",
+    "hash": "sha256-jhxhBt5IrZ4441XwND7qmu6NQAqm2+3EpPxcB4l6dGU=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-grey": {
+    "theme": "neo-candy-papirus-grey",
+    "rev": "373c984b9ce7a08afd38166fa97eab110210972c",
+    "date": "2026-06-27",
+    "hash": "sha256-WmXc9kugYp+MKj2W8+wJezxr8WFYkDcjCJ4vbI6J238=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-indigo": {
+    "theme": "neo-candy-papirus-indigo",
+    "rev": "fc2b29c5b85f01da247fdf685b9f50903e012b18",
+    "date": "2026-06-27",
+    "hash": "sha256-FGheHGMcLwbOD/P0yK1idoxlyL4H3XKTbdBFPIJ2zl4=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-magenta": {
+    "theme": "neo-candy-papirus-magenta",
+    "rev": "92700b2a3df1d7f0643eb8b3a83b9efde96c663e",
+    "date": "2026-06-27",
+    "hash": "sha256-IaUTrjWAGLYFafTLKM6G/JzuCb/cIMf9N2py11s8eoU=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-nordic": {
+    "theme": "neo-candy-papirus-nordic",
+    "rev": "35684c2a3ce4a7d20313d4eb12a7c9dc7949095d",
+    "date": "2026-06-27",
+    "hash": "sha256-WrRzmB9FkXHZaDJToc9rJKcJeSvGIWXbyRdUWF2Lj80=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-orange": {
+    "theme": "neo-candy-papirus-orange",
+    "rev": "dfd94d5a7959a499d7bc12aff7611d4c694931a9",
+    "date": "2026-06-27",
+    "hash": "sha256-db1Jj+L3M/jFEGBW1YG9btWXxW7tbcoHGBib+eBG+8I=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-palebrown": {
+    "theme": "neo-candy-papirus-palebrown",
+    "rev": "4547d0c9d5351abc48aef94e62bd215eedb0a19d",
+    "date": "2026-06-27",
+    "hash": "sha256-qI3636PxFidj4iAsrVmlzoibXDC+v6wCHiwFHVumISg=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-paleorange": {
+    "theme": "neo-candy-papirus-paleorange",
+    "rev": "247febc1ec3d4ef5a5f259540e6cf27ae2ef239d",
+    "date": "2026-06-27",
+    "hash": "sha256-g23yFOVgB6cuZ7y1VCSfQOdxUmSpSVcnszr6rMyLK7Y=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-pink": {
+    "theme": "neo-candy-papirus-pink",
+    "rev": "bcaddc74620e64f5b136d9e056cb1114289eee82",
+    "date": "2026-06-27",
+    "hash": "sha256-3mQx3vrbXSW8Re3TzfUDJeBHJBIebyZS5agooBAnkL4=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-red": {
+    "theme": "neo-candy-papirus-red",
+    "rev": "b74109388458229b23cc29d0ae34bd04e9f75428",
+    "date": "2026-06-27",
+    "hash": "sha256-0pRvJ2soHuaoEAqDnIf+dWBBYrG63ly8Tq58MF5nbbQ=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-teal": {
+    "theme": "neo-candy-papirus-teal",
+    "rev": "04e547c39ccb76caf078fe4a8b929f1b44055f09",
+    "date": "2026-06-27",
+    "hash": "sha256-Ty0CR/G+pecRSJj5UxSQaSNQQ3ZPNH/30jsPaLvsp0M=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-violet": {
+    "theme": "neo-candy-papirus-violet",
+    "rev": "54093a6264682a03458d958ab76dfa843a51b062",
+    "date": "2026-06-27",
+    "hash": "sha256-+PN+rRExvfCxUkyC+hibhUmzT+CAZ0SLr6D9Jn6Bb1I=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-white": {
+    "theme": "neo-candy-papirus-white",
+    "rev": "152daf62dd6c3fb0848beca923b20a68d5643ec9",
+    "date": "2026-06-27",
+    "hash": "sha256-7zKq+IoCoSjdFnHeeK8c0hHKP3DZbym4TzbrD0Lx5qg=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-yaru": {
+    "theme": "neo-candy-papirus-yaru",
+    "rev": "0b1225a7e290071fd26c664accf87b96e61daca8",
+    "date": "2026-06-27",
+    "hash": "sha256-3xCmC87SbRhBWwicXD+5IPavPhfL/RiaR4mFGeNmZes=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-papirus-yellow": {
+    "theme": "neo-candy-papirus-yellow",
+    "rev": "f2978fee48bd82db40c2632a995a73f890f8edf3",
+    "date": "2026-06-27",
+    "hash": "sha256-l0HNntbo+LHbTINkK8HHDYJE7MhkMchQKrF4GYXHk5o=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-qogir": {
+    "theme": "neo-candy-qogir",
+    "rev": "a7a531dfc6e6e5cd9bc233b81723f441017cfead",
+    "date": "2026-06-23",
+    "hash": "sha256-lZSGrCT+OI1IkBXZi9dWvMNgSgaPlONok0TP0kaelEU=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela": {
+    "theme": "neo-candy-tela",
+    "rev": "bd1efe00f432b32f7d3d0c8c1563667ae7c3bcc2",
+    "date": "2026-06-23",
+    "hash": "sha256-ruJVzBgM9kKkQzGKAbQJfQdeDUpmJMamAIfRULrQON8=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-black": {
+    "theme": "neo-candy-tela-black",
+    "rev": "a1797b2e3057ee91457f459e07001fc4acfe8348",
+    "date": "2026-06-23",
+    "hash": "sha256-BJducKyIbnF0bGffpeQFvWeW7Yr8nx+P5p7+heu3kss=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-blue": {
+    "theme": "neo-candy-tela-blue",
+    "rev": "ac5169ba690c9144887fbfa65053138053d1bce6",
+    "date": "2026-06-23",
+    "hash": "sha256-a9BgE26WUORulf2758y4tOsSZw8rro2HlX9ptaBf1ts=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-brown": {
+    "theme": "neo-candy-tela-brown",
+    "rev": "90114914425ca0954937f7f5d1961d3f9ea7cf16",
+    "date": "2026-06-23",
+    "hash": "sha256-jklrWvGIJXSV8BUvRn/6UTpc61pjWWAjuWA8VAPqZ9g=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-dracula": {
+    "theme": "neo-candy-tela-dracula",
+    "rev": "15950e957a56d547255c802ad51215e9001b1e73",
+    "date": "2026-06-23",
+    "hash": "sha256-dm5PMLO/ZxEGzFkiZC6yvZV+Gl2VllDoa8zEf7iIpBQ=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-green": {
+    "theme": "neo-candy-tela-green",
+    "rev": "9c2a08e5fc6bc7abef102227b5e87770681f20e9",
+    "date": "2026-06-23",
+    "hash": "sha256-H5v2dFFh/bgTOzqbJT8BnHmniizIDgjeFWuOcd885JQ=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-grey": {
+    "theme": "neo-candy-tela-grey",
+    "rev": "434b90c2df660b2ef2be428f15642274f97743bb",
+    "date": "2026-06-23",
+    "hash": "sha256-B3/5NNcDAlzQ7KY1TUiIf4SCJJ6ndBp8hMnGtsZqsTQ=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-manjaro": {
+    "theme": "neo-candy-tela-manjaro",
+    "rev": "fc2d37c391933e94de27ef50a4b67596ba523b90",
+    "date": "2026-06-23",
+    "hash": "sha256-CBl5ZvzsKk0mOQy5/vus6UqalKaggYengeNbUbz9IWo=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-nord": {
+    "theme": "neo-candy-tela-nord",
+    "rev": "287a5c2cdbd82b83ccb2e504b248f33e6c15dab1",
+    "date": "2026-06-23",
+    "hash": "sha256-u0SybS9u8gh/jcnfy0ve7415OdMSAWcjrQZg1mPre+w=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-orange": {
+    "theme": "neo-candy-tela-orange",
+    "rev": "0c52904fd4fba6d6163a084b5099a3312c2bc306",
+    "date": "2026-06-23",
+    "hash": "sha256-ZtAnuuUMLO5Ufvtje47/pnv35O7Mf4b4xxGqXGaSZKY=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-pink": {
+    "theme": "neo-candy-tela-pink",
+    "rev": "96dc3d6d651d06697352ed4d78ea4037c82a0c01",
+    "date": "2026-06-23",
+    "hash": "sha256-4kWI8DBY2VdZ2Jv3JUvTkUeD9USxZnoXEkKYzFZGnTQ=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-purple": {
+    "theme": "neo-candy-tela-purple",
+    "rev": "055ec29c9a1f793adcda964c6b625f4fc7381742",
+    "date": "2026-06-23",
+    "hash": "sha256-XegiNHd/++N9/O1r08dsqSggmBmeL8dR+Ml8LzcENIw=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-red": {
+    "theme": "neo-candy-tela-red",
+    "rev": "4abc7882ddd95b0b55da725ba8cb842bdd003497",
+    "date": "2026-06-23",
+    "hash": "sha256-F/TPr8vJXAFj7VqQMdQvVwRyF/QokXIHhKVcjN58r80=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-ubuntu": {
+    "theme": "neo-candy-tela-ubuntu",
+    "rev": "0bca2449e0cdfafdf02dfd7d5017ae591804a996",
+    "date": "2026-06-23",
+    "hash": "sha256-pcNag0uYlK96qvM6aCXXdZdyT+hJ5gJT8e7XpTqoL2w=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-tela-yellow": {
+    "theme": "neo-candy-tela-yellow",
+    "rev": "c2443acf059c84a350b830a2f9a7e49b59d2c17f",
+    "date": "2026-06-23",
+    "hash": "sha256-Dj9yqYevX4H48O/aTB9e4WzYSsgocN2m8SxYKGr5bSE=",
+    "license": "gpl3Only",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-vertexed": {
+    "theme": "neo-candy-vertexed",
+    "rev": "a3f5e8af4b61e4b1b3e7856bd5fda8f259b5aad9",
+    "date": "2026-06-23",
+    "hash": "sha256-U0tQ02xIFh6L+kcx7lRpbU6zpb3Rh/7FOdF/B9t/Mh8=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  },
+  "neo-candy-vimix-black": {
+    "theme": "neo-candy-vimix-black",
+    "rev": "0977bf2af79bc994f5a78d42e236d8ad9960cbf5",
+    "date": "2026-06-23",
+    "hash": "sha256-SDNo9RrRvHUJt8MXk3wMwY9QSakdNG9m1DFnFf+wejI=",
+    "license": "cc-by-nc-sa-40",
+    "inherits": [
+      "neo-candy-icons",
+      "hicolor"
+    ]
+  }
+}

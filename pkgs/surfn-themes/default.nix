@@ -1,4 +1,4 @@
-# Every Surfn icon theme from one recipe; sources.json is written by update.py.
+# Every icon theme of a family from one recipe: Surfn, and ../neo-candy-themes with its own list. update.py writes sources.json.
 # Surfn-Kiro is not in the list, it has its own recipe in ../surfn-kiro.
 {
   lib,
@@ -8,10 +8,11 @@
   callPackage,
   adwaita-icon-theme,
   hicolor-icon-theme,
+  sourcesFile ? ./sources.json,
 }:
 
 let
-  sources = lib.importJSON ./sources.json;
+  sources = lib.importJSON sourcesFile;
   repoOf = lib.mapAttrs' (repo: source: lib.nameValuePair source.theme repo) sources;
 
   breeze-icon-files = callPackage ../breeze-icon-files/package.nix { };
@@ -36,6 +37,9 @@ let
     );
 
   packageOf = theme: if repoOf ? ${theme} then themes.${repoOf.${theme}} else otherParents.${theme};
+
+  # neo-candy-icons ships the themes it builds on in the same repository
+  foldersOf = source: [ source.theme ] ++ source.bundled or [ ];
 
   mkTheme =
     repo: source:
@@ -65,13 +69,24 @@ let
         runHook preInstall
 
         mkdir -p $out/share/icons
-        cp -r usr/share/icons/${source.theme} $out/share/icons/
+        ${lib.concatMapStringsSep "\n" (folder: "cp -r usr/share/icons/${folder} $out/share/icons/") (
+          foldersOf source
+        )}
+        ${lib.concatMapStrings (
+          theme:
+          lib.concatMapStrings (folder: ''
+            ln -s ${packageOf theme}/share/icons/${folder} $out/share/icons/${folder}
+          '') (if repoOf ? ${theme} then foldersOf sources.${repoOf.${theme}} else [ theme ])
+        ) (lib.filter (theme: repoOf ? ${theme} || otherParents ? ${theme}) (ancestorsOf source.theme))}
+        # neo-candy-icons-light takes its status icons from /usr/share/icons/breeze: use the breeze linked above
+        find $out/share/icons -type l -lname '/usr/share/icons/*' | while read -r link; do
+          ln -sfn "$out/share/icons/$(readlink "$link" | cut -d/ -f5-)" "$link"
+        done
         # links to folders that are empty, and git does not keep those
         find $out/share/icons -xtype l -delete
-        gtk-update-icon-cache --force $out/share/icons/${source.theme}
-        ${lib.concatMapStrings (theme: ''
-          ln -s ${packageOf theme}/share/icons/${theme} $out/share/icons/${theme}
-        '') (lib.filter (theme: repoOf ? ${theme} || otherParents ? ${theme}) (ancestorsOf source.theme))}
+        ${lib.concatMapStringsSep "\n" (
+          folder: "gtk-update-icon-cache --force $out/share/icons/${folder}"
+        ) (foldersOf source)}
         install -Dm644 -t $out/share/licenses/${repo} LICENSE*
 
         runHook postInstall

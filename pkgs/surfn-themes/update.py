@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Write sources.json from local clones of the Surfn repositories; needs git, not Nix.
+"""Write the sources.json of an icon family from local clones of its repositories; needs git, not Nix.
 
-Usage: update.py FOLDER_WITH_THE_CLONES
+Usage: update.py FOLDER_WITH_THE_CLONES [surfn|neo-candy]
 """
 
 import base64
@@ -75,14 +75,17 @@ def nix_hash(repo, rev):
 def describe(repo):
     """Return the entry of one theme, from the commit that is on GitHub."""
     rev = _git(repo, "rev-parse", "@{upstream}").decode().strip()
-    theme = _git(repo, "ls-tree", "--name-only", f"{rev}:{ICONS}").decode().split()
-    if len(theme) != 1:
-        sys.exit(f"{repo.name}: expected one theme, found {theme}")
-    index = _git(repo, "show", f"{rev}:{ICONS}/{theme[0]}/index.theme").decode().splitlines()
+    folders = _git(repo, "ls-tree", "--name-only", f"{rev}:{ICONS}").decode().split()
+    theme = folders[0] if len(folders) == 1 else next((f for f in folders if f.lower() == repo.name), None)
+    if theme is None:
+        sys.exit(f"{repo.name}: no folder with its name in {folders}")
+    index = _git(repo, "show", f"{rev}:{ICONS}/{theme}/index.theme").decode().splitlines()
     inherits = next(line for line in index if line.startswith("Inherits=")).split("=", 1)[1]
     licence = _git(repo, "show", f"{rev}:LICENSE").decode(errors="replace").splitlines()[0]
+    bundled = [f for f in folders if f != theme]
     return {
-        "theme": theme[0],
+        "theme": theme,
+        **({"bundled": bundled} if bundled else {}),
         "rev": rev,
         "date": _git(repo, "log", "-1", "--format=%cs", rev).decode().strip(),
         "hash": nix_hash(repo, rev),
@@ -92,11 +95,12 @@ def describe(repo):
 
 
 def main():
-    if len(sys.argv) != 2:
+    if len(sys.argv) not in (2, 3):
         sys.exit(__doc__)
-    repos = sorted(path for path in Path(sys.argv[1]).glob("surfn*") if (path / ICONS).is_dir())
+    family = sys.argv[2] if len(sys.argv) == 3 else "surfn"
+    repos = sorted(path for path in Path(sys.argv[1]).glob(f"{family}*") if (path / ICONS).is_dir())
     sources = {repo.name: describe(repo) for repo in repos}
-    target = Path(__file__).with_name("sources.json")
+    target = Path(__file__).resolve().parents[1] / f"{family}-themes" / "sources.json"
     target.write_text(json.dumps(sources, indent=2) + "\n")
     print(f"{len(sources)} themes written to {target}")
 

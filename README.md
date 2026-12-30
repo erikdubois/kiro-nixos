@@ -14,10 +14,14 @@ The packages and modules an installed Kiro-NixOS updates from. Your system finds
   [modules/kiro-app-groups.nix](modules/kiro-app-groups.nix).
 
 <a name="surfn-icons-and-arc-dawn-on-any-nixos"></a>
-## Surfn icons and Arc themes on any NixOS
+## Icons and themes on any NixOS
 
-All 103 Surfn icon themes and the Arc GTK theme in 56 colours are packages in this flake, also for a NixOS without the Kiro
-desktop. Each icon theme brings the themes it builds on.
+These are packages in this flake, also for a NixOS without the Kiro desktop:
+
+- **200 icon themes:** all 103 Surfn themes and all 97 neo-candy themes
+- **GTK themes:** Arc in 56 colours and Celestial in 66 colours, light and dark
+
+Each icon theme brings the themes it builds on.
 
 | | |
 |---|---|
@@ -58,6 +62,9 @@ environment.systemPackages = with inputs.kiro-nixos.packages.x86_64-linux; [
 The names are those of the repositories: `surfn`, `surfn-kiro`, `surfn-arc-breeze`, `surfn-tela-nord`, `surfn-mint-y-teal`
 and so on. The Arc colours start with `kiro-arc-`: `kiro-arc-casablanca`, `kiro-arc-slate-grey`, `kiro-arc-dawn`. Each brings its
 light and dark versions. The full list: `nix flake show github:erikdubois/kiro-nixos`. The original Arc theme is in nixpkgs: `arc-theme`.
+
+Celestial starts with `celestial-`: `celestial-sea`, `celestial-night-owl`. The neo-candy names are `neo-candy-icons`, `neo-candy-papirus-red`,
+`neo-candy-tela-orange` and so on.
 
 ## Change the kernel
 
