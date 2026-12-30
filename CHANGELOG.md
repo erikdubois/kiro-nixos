@@ -23,7 +23,7 @@
 - `pkgs/more-themes`: mostly the nixpkgs recipe with another colour, else the maker's own installer or ready folders. All 34 built in a VM.
   Folder names are those of the Arch packages, so the looks in our apps find them (links where nixpkgs uses another name).
 - `modules/kiro-user-packages.nix`: a user service reads `/var/lib/kiro/user-packages` (store paths the installer copied to the disk) and runs
-  `nix profile add` once for each.
+  `nix profile add` once for each, with a temporary folder that is removed after it: Nix leaves a copy of the whole profile there.
 - `pkgs/plank-reloaded`: the wrapper starts `libexec/plank`, so the process is called `plank` and not `.plank-wrapped`. `services.bamf` is on in the
   Xfce module: a dock needs it to know which window belongs to which program.
 - `modules/kiro-system.nix`: NetworkManager's resolvconf hook sends avahi a SIGHUP; during its start that kills it and its pid file blocks every

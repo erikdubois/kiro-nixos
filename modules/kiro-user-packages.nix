@@ -28,6 +28,10 @@ in
       seen="''${XDG_STATE_HOME:-$HOME/.local/state}/kiro/user-packages"
       mkdir -p "$(dirname "$seen")"
       touch "$seen"
+      # nix profile leaves a copy of the whole profile in its temporary folder
+      TMPDIR="$(mktemp -d)"
+      export TMPDIR
+      trap 'rm -rf "$TMPDIR"' EXIT
       while read -r package; do
         if [ ! -e "$package" ] || grep -qxF "$package" "$seen"; then
           continue
