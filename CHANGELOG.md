@@ -11,10 +11,17 @@
 - **Surfn-Kiro falls back to the Breeze icons again.** Icons that Surfn-Kiro does not have itself were missing on NixOS.
 - **Updating works with the newest NixOS packages again.** NixOS dropped Redshift; the night light in the Ohmychadwm menu now uses
   Gammastep. Insync builds again too.
+- **34 more themes, icon sets and mouse pointers** that NixOS does not have, or only in other colours: Colloid in Nord, Dracula, Gruvbox, Everforest and
+  Catppuccin, Vimix, Layan, Material Palenight, Gruvbox Material, Bibata in four more colours and in moving rainbow, Sweet, McMojave, Fluent and more.
+- **Plank Reloaded, the dock Kiro uses on Arch,** and 200 dock themes: `plank-reloaded` and `kiro-plank-themes`.
 - **Network printers and other computers are always found.** Now and then the service that finds them (avahi) stopped while the computer was
   starting and stayed off until the next restart. `kes` and every rebuild then ended with an error, although the change went through.
 
 **Technical Details**
+- `pkgs/more-themes`: mostly the nixpkgs recipe with another colour, else the maker's own installer or ready folders. All 34 built in a VM.
+  Folder names are those of the Arch packages, so the looks in our apps find them (links where nixpkgs uses another name).
+- `pkgs/plank-reloaded`: the wrapper starts `libexec/plank`, so the process is called `plank` and not `.plank-wrapped`. `services.bamf` is on in the
+  Xfce module: a dock needs it to know which window belongs to which program.
 - `modules/kiro-system.nix`: NetworkManager's resolvconf hook sends avahi a SIGHUP; during its start that kills it and its pid file blocks every
   later start. The pid file now goes before each start and the service restarts itself. Provoked in a VM: killed at start 4 of 5 times,
   0 of those came back without the fix, all of them with it.
@@ -40,8 +47,8 @@
 
 **Files Modified**
 - `flake.nix`, `README.md`, `CHANGELOG.md`, `pkgs/surfn-kiro/package.nix`, `pkgs/ohmychadwm/package.nix`, `pkgs/ohmychadwm/nixos-menu.sh`,
-  `modules/kiro-app-groups.nix`, `modules/kiro-system.nix`
-- New: `pkgs/arc-themes/default.nix`, `pkgs/celestial-themes/default.nix`, `pkgs/neo-candy-themes/`, `pkgs/surfn-themes/`, `pkgs/breeze-icon-files/package.nix`
+  `modules/kiro-app-groups.nix`, `modules/kiro-system.nix`, `modules/kiro-xfce.nix`
+- New: `pkgs/more-themes/default.nix`, `pkgs/plank-reloaded/package.nix`, `pkgs/kiro-plank-themes/package.nix`, `pkgs/arc-themes/default.nix`, `pkgs/celestial-themes/default.nix`, `pkgs/neo-candy-themes/`, `pkgs/surfn-themes/`, `pkgs/breeze-icon-files/package.nix`
 
 ## 2026.12.26
 

@@ -21,6 +21,7 @@
               config.allowUnfreePackages = [
                 "surfn-kiro"
                 "kiro-atelier-wallpapers"
+                "kiro-plank-themes"
               ]
               ++ builtins.filter (name: iconSources.${name}.license == "cc-by-nc-sa-40") (
                 builtins.attrNames iconSources
@@ -51,6 +52,8 @@
           "plymouth-theme-kiro-logo"
           "kiro-system-files"
           "archlinux-logout"
+          "plank-reloaded"
+          "kiro-plank-themes"
         ] (name: pkgs.callPackage ./pkgs/${name}/package.nix { })
         # surfn, surfn-papirus-bluegrey, surfn-tela-nord, ...: all Surfn icon themes
         // pkgs.callPackages ./pkgs/surfn-themes { }
@@ -60,6 +63,8 @@
         // pkgs.callPackages ./pkgs/celestial-themes { }
         # neo-candy-icons, neo-candy-papirus-red, ...: all neo-candy icon themes
         // pkgs.callPackages ./pkgs/neo-candy-themes { }
+        # colloid-gtk-nord, bibata-modern-pink, ...: themes and colours that nixpkgs does not have
+        // pkgs.callPackages ./pkgs/more-themes { }
         // {
           default = self.packages.${pkgs.stdenv.hostPlatform.system}.ohmychadwm;
         }

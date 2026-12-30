@@ -47,6 +47,8 @@ in
     services.xserver.desktopManager.xfce.enable = true;
     services.displayManager.sessionPackages = [ cfg.package ];
     services.displayManager.sddm.enable = lib.mkDefault true;
+    # a dock needs it to see which window belongs to which program
+    services.bamf.enable = lib.mkDefault true;
 
     # ~/.config/xfce4, ~/.config/Thunar and the clipman autostart, copied before xfconfd starts
     kiro.skel.packages = [ cfg.package ];
