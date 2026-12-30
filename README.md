@@ -19,6 +19,12 @@ The packages and modules an installed Kiro-NixOS updates from. Your system finds
 All 103 Surfn icon themes and the Arc GTK theme in 56 colours are packages in this flake, also for a NixOS without the Kiro
 desktop. Each icon theme brings the themes it builds on.
 
+| | |
+|---|---|
+| [![Arc Rusty-orange, dark with Surfn-Papirus-Deeporange](https://kiroproject.be/assets/kiro-nixos/look-rusty-orange.webp)](https://kiroproject.be/assets/kiro-nixos/look-rusty-orange.webp)<br>Arc Rusty-orange, dark + Surfn-Papirus-Deeporange | [![Arc Mantis, darker with Surfn-Papirus-Green](https://kiroproject.be/assets/kiro-nixos/look-mantis.webp)](https://kiroproject.be/assets/kiro-nixos/look-mantis.webp)<br>Arc Mantis, darker + Surfn-Papirus-Green |
+| [![Arc Pink, light with Surfn-Horst-Pink](https://kiroproject.be/assets/kiro-nixos/look-pink.webp)](https://kiroproject.be/assets/kiro-nixos/look-pink.webp)<br>Arc Pink, light + Surfn-Horst-Pink | [![Arc Casablanca, dark with Surfn-Papirus-Casablanca](https://kiroproject.be/assets/kiro-nixos/look-casablanca.webp)](https://kiroproject.be/assets/kiro-nixos/look-casablanca.webp)<br>Arc Casablanca, dark + Surfn-Papirus-Casablanca |
+| [![Arc Aqua, dark with Surfn-Horst-Aqua](https://kiroproject.be/assets/kiro-nixos/look-aqua.webp)](https://kiroproject.be/assets/kiro-nixos/look-aqua.webp)<br>Arc Aqua, dark + Surfn-Horst-Aqua | [![Arc Bright-lilac, dark with Surfn-Papirus-Magenta](https://kiroproject.be/assets/kiro-nixos/look-bright-lilac.webp)](https://kiroproject.be/assets/kiro-nixos/look-bright-lilac.webp)<br>Arc Bright-lilac, dark + Surfn-Papirus-Magenta |
+
 **On Kiro-NixOS**, add one line to `/etc/nixos/flake.nix`, under `./configuration.nix`:
 
 ```nix

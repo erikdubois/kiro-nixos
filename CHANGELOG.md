@@ -12,6 +12,7 @@
   Gammastep. Insync builds again too.
 
 **Technical Details**
+- The six pictures in the README are on kiroproject.be, not in this repository: every system that updates downloads the repository.
 - `pkgs/arc-themes`: one recipe with a list of colours, all from the `kiro-arc-themes` repository. Tested in a VM: all 55 build and have the
   same files as the repository.
 - `pkgs/ohmychadwm`: `gammastep` in place of `redshift`, and `nixos-menu.sh` has its own night light. That file is read from the
