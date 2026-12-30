@@ -7,6 +7,10 @@ The packages and modules an installed Kiro-NixOS updates from. Your system finds
 
 [![Kiro-NixOS: the Kiro desktop on NixOS](https://img.youtube.com/vi/ZIYRQvEonIU/hqdefault.jpg)](https://youtu.be/ZIYRQvEonIU)
 
+**Kiro-NixOS Premium (6:32):** 230 looks, one click each, on Xfce with three screens: looks for every season, the panel, the dock and the wallpapers.
+
+[![Kiro-NixOS Premium: 230 one-click looks on NixOS with Xfce](https://img.youtube.com/vi/EUti8WPN10s/hqdefault.jpg)](https://youtu.be/EUti8WPN10s)
+
 - **Update Kiro and NixOS:** `kiro-nixos-update`, or Update in the Ohmychadwm menu.
 - **Go back to the version before:** `rollback`, or pick an older version in the boot menu.
 - **Add or remove apps:** edit `/etc/nixos/configuration.nix`, then run

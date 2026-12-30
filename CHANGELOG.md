@@ -3,6 +3,7 @@
 ## 2026.12.30
 
 **What Changed**
+- **README: the video about Kiro-NixOS Premium**, below the first video.
 - **All 103 Surfn icon themes are packages in this flake**, also for a NixOS without the Kiro desktop: `surfn`,
   `surfn-papirus-bluegrey`, `surfn-tela-nord` and so on. The README shows how to install them, on
   Kiro-NixOS and on any other NixOS.
