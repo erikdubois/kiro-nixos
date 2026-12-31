@@ -291,6 +291,14 @@ stdenv.mkDerivation (finalAttrs: {
     sed -i -e 's/vivaldi-stable/vivaldi/' -e 's/gnome-screenshot -i/xfce4-screenshooter/' \
       -e 's/#Gnome-Screenshot/#Screenshot/' -e 's/gnome-screenshot (interactive)/xfce4-screenshooter (interactive)/' \
       ${skel}/sxhkd/sxhkdrc ${skel}/keybindings*.txt
+    # Ctrl+Alt+H opens Kiro-NixOS Premium, which the ISO gives to every new user, instead of Arch's ohmychadwm-tweak-tool
+    sed -i -E '/^ctrl \+ alt \+ h$/{n;s/^([[:space:]]+)ohmychadwm-tweak-tool$/\1kirotux-xfce-premium/}' ${skel}/sxhkd/sxhkdrc
+    sed -i 's/^#Ohmychadwm Tweak Tool$/#Kiro-NixOS Premium/' ${skel}/sxhkd/sxhkdrc
+    sed -i -E 's/^(  ctrl \+ alt \+ h +)ohmychadwm-tweak-tool$/\1kirotux-xfce-premium/' ${skel}/keybindings*.txt
+    if [ "$(grep -hcE '^(  ctrl \+ alt \+ h +|    )kirotux-xfce-premium$' ${skel}/sxhkd/sxhkdrc ${skel}/keybindings*.txt | sort -u)" != 1 ]; then
+      echo "Ctrl+Alt+H is not set in every file"
+      exit 1
+    fi
     awk 'BEGIN { RS = ""; ORS = "\n\n" } !/\n[ \t]+(${deadTools})[ \t]*(\n|$)/' ${skel}/sxhkd/sxhkdrc > sxhkdrc.new
     mv sxhkdrc.new ${skel}/sxhkd/sxhkdrc
     sed -i -E '/^  .* (${deadTools})( |$)/d' ${skel}/keybindings*.txt

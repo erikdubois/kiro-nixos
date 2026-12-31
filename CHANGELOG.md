@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026.12.31
+
+**What Changed**
+- **Ctrl+Alt+H in Ohmychadwm opens Kiro-NixOS Premium**, from the first login of every new user. The app added the key itself, but only once it
+  had been opened. Xfce already had it.
+
+**Technical Details**
+- `pkgs/ohmychadwm`: the key that starts `ohmychadwm-tweak-tool` on Arch starts `kirotux-xfce-premium` here, in `sxhkdrc` and the three key lists.
+  The build stops when one of them has no such line. Someone who already has an Ohmychadwm folder keeps their own keys.
+
+**Files Modified**
+- `pkgs/ohmychadwm/package.nix`
+
 ## 2026.12.30
 
 **What Changed**
