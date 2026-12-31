@@ -90,6 +90,12 @@
 }:
 
 let
+  # A game that opens at the size of the screen only loses its border when it goes full screen. fastcompmgr did not
+  # notice that and kept showing the picture from before the game had drawn anything.
+  fastcompmgr-fixed = fastcompmgr.overrideAttrs (old: {
+    patches = (old.patches or [ ]) ++ [ ./fastcompmgr-border.patch ];
+  });
+
   runtimeDeps = [
     acpi
     alacritty
@@ -110,7 +116,7 @@ let
     xclip
     xfce4-notifyd
     xsetroot
-    fastcompmgr
+    fastcompmgr-fixed
     flameshot
     gvfs
     networkmanagerapplet

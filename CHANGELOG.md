@@ -5,13 +5,18 @@
 **What Changed**
 - **Ctrl+Alt+H in Ohmychadwm opens Kiro-NixOS Premium**, from the first login of every new user. The app added the key itself, but only once it
   had been opened. Xfce already had it.
+- **Full-screen games show again in Ohmychadwm.** A game that opens at the size of the screen, such as Xonotic, ran but only the wallpaper was visible.
 
 **Technical Details**
 - `pkgs/ohmychadwm`: the key that starts `ohmychadwm-tweak-tool` on Arch starts `kirotux-xfce-premium` here, in `sxhkdrc` and the three key lists.
   The build stops when one of them has no such line. Someone who already has an Ohmychadwm folder keeps their own keys.
 
+- `fastcompmgr-border.patch`: fastcompmgr fetched a window's new picture only when its width or height changed. Going full screen can remove only the
+  border, which also makes a new picture. Tested with Xonotic on Intel and on NVIDIA's own driver, with and without the patch.
+
 **Files Modified**
 - `pkgs/ohmychadwm/package.nix`
+- New: `pkgs/ohmychadwm/fastcompmgr-border.patch`
 
 ## 2026.12.30
 
