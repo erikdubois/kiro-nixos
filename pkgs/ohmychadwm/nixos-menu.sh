@@ -82,19 +82,6 @@ show_alacritty_shell_menu() {
     notify-send "ohmychadwm" "$(_tf 'Alacritty shell set to ${chosen}')"
 }
 
-# without PulseAudio: the sound runs on PipeWire, and starting PulseAudio next to it cuts the sound off
-show_restart_hardware_menu() {
-    case $(pick "$(_t "Hardware")" \
-            pipewire  "$(_t "Audio (PipeWire)")" \
-            wifi      "Wi-Fi" \
-            bluetooth "Bluetooth") in
-        pipewire)  _restart_pipewire ;;
-        wifi)      present_terminal "printf 'Running: sudo systemctl restart NetworkManager\n\n'; sudo systemctl restart NetworkManager && echo Done" ;;
-        bluetooth) present_terminal "printf 'Running: sudo systemctl restart bluetooth\n\n'; sudo systemctl restart bluetooth && echo Done" ;;
-        *)         return 1 ;;
-    esac
-}
-
 # nixpkgs dropped redshift; gammastep takes the same options
 _toggle_nightlight() {
     local state_file="${HOME}/.local/state/ohmychadwm/toggles/nightlight-on"
@@ -110,27 +97,6 @@ _toggle_nightlight() {
         disown
         notify-send "$(_t "Night light")" "$(_t "Enabled (4000K)")"
     fi
-}
-
-# without auto-lock: it needs xautolock, which is not installed, and said "Enabled" anyway
-show_toggle_menu() {
-    local nightlight picom fastcompmgr
-    nightlight=$(_t "Enable night light")
-    picom=$(_t "Start picom")
-    fastcompmgr=$(_t "Start fastcompmgr")
-    [[ -f "${HOME}/.local/state/ohmychadwm/toggles/nightlight-on" ]] && nightlight=$(_t "Disable night light")
-    pgrep -x picom       &>/dev/null && picom=$(_t "Stop picom")
-    pgrep -x fastcompmgr &>/dev/null && fastcompmgr=$(_t "Stop fastcompmgr")
-
-    case $(pick "$(_t "Toggle")" \
-            nightlight  "$nightlight" \
-            picom       "$picom" \
-            fastcompmgr "$fastcompmgr") in
-        nightlight)  _toggle_nightlight ;;
-        picom)       _toggle_picom ;;
-        fastcompmgr) _toggle_fastcompmgr ;;
-        *)           return 1 ;;
-    esac
 }
 
 show_learn_menu() {

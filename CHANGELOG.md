@@ -5,17 +5,25 @@
 **What Changed**
 - **Ctrl+Alt+H in Ohmychadwm opens Kiro-NixOS Premium**, from the first login of every new user. The app added the key itself, but only once it
   had been opened. Xfce already had it.
+- **Newer Ohmychadwm (30 December),** for new users:
+  - on a laptop the battery icon is in the tray, and the bar can show the battery (menu: Status modules)
+  - Auto-lock is in the menu again (Trigger > Toggle): it locks after 10 minutes and is still on after the next login
+  - the sound icon is dark on a light bar
+- **NVIDIA with picom: the desktop comes back after waking from sleep,** for everyone.
 - **Full-screen games show again in Ohmychadwm.** A game that opens at the size of the screen, such as Xonotic, ran but only the wallpaper was visible.
 
 **Technical Details**
 - `pkgs/ohmychadwm`: the key that starts `ohmychadwm-tweak-tool` on Arch starts `kirotux-xfce-premium` here, in `sxhkdrc` and the three key lists.
   The build stops when one of them has no such line. Someone who already has an Ohmychadwm folder keeps their own keys.
 
+- `ohmychadwm` `3568aa0` (was `8be5080`), with `xautolock`, `xprop` and `glxinfo`. The key for the Virtual Machine Tweak Tool goes out, that app does not
+  exist here. `ohmychadwm-sound-icon` stays: people's own copy of `run.sh` still calls it. `exec-ohmychadwm` starts `ohmychadwm-resume-redraw`.
+- `nixos-menu.sh`: the toggle and hardware menus are Ohmychadwm's own again.
 - `fastcompmgr-border.patch`: fastcompmgr fetched a window's new picture only when its width or height changed. Going full screen can remove only the
   border, which also makes a new picture. Tested with Xonotic on Intel and on NVIDIA's own driver, with and without the patch.
 
 **Files Modified**
-- `pkgs/ohmychadwm/package.nix`
+- `pkgs/ohmychadwm/package.nix`, `pkgs/ohmychadwm/nixos-menu.sh`
 - New: `pkgs/ohmychadwm/fastcompmgr-border.patch`
 
 ## 2026.12.30

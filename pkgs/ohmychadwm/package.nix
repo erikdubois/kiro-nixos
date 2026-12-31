@@ -38,6 +38,7 @@
   wget,
   xclip,
   xfce4-notifyd,
+  xprop,
   xsetroot,
   # optional tools run.sh starts when present
   fastcompmgr,
@@ -61,6 +62,7 @@
   gammastep,
   gettext,
   libnotify,
+  mesa-demos,
   psmisc,
   pulseaudio,
   simplescreenrecorder,
@@ -69,6 +71,7 @@
   arandr,
   pywal16,
   variety,
+  xautolock,
   xdotool,
   xfce4-screenshooter,
   xfce4-settings,
@@ -115,6 +118,7 @@ let
     wget
     xclip
     xfce4-notifyd
+    xprop
     xsetroot
     fastcompmgr-fixed
     flameshot
@@ -135,6 +139,7 @@ let
     gammastep # night light, see nixos-menu.sh
     gettext
     libnotify
+    mesa-demos # glxinfo, for ohmychadwm-resume-redraw
     psmisc
     pulseaudio # pactl
     simplescreenrecorder
@@ -142,6 +147,7 @@ let
     arandr
     pywal16
     variety
+    xautolock # the menu's auto-lock
     xdotool
     xfce4-screenshooter
     xfce4-settings
@@ -224,6 +230,7 @@ let
     "fastfetch-tweak-tool"
     "ohmychadwm-tweak-tool"
     "gaming-tweak-tool"
+    "virtual-machine-tweak-tool"
     "kiro-iso-builder"
     "pamac-manager"
     "alacritty -e claude"
@@ -231,13 +238,13 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "ohmychadwm";
-  version = "unstable-2026-12-22";
+  version = "unstable-2026-12-30";
 
   src = fetchFromGitHub {
     owner = "kirodubes";
     repo = "ohmychadwm";
-    rev = "8be5080bd7de5945ad67c92a052bd08c65e10814";
-    hash = "sha256-buFhMqhH3n40xQiAeCGgcbBztzDC/dy/vAgEZI8qHr0=";
+    rev = "3568aa0b2184623c0fc4e88ba3c5bdf129bcdab7";
+    hash = "sha256-RGSq1NhYqvAqRWboxU4eUimZwTYiAYr/btutlJiZhK0=";
   };
 
   nativeBuildInputs = [
@@ -272,7 +279,6 @@ stdenv.mkDerivation (finalAttrs: {
       --replace-fail 'run blueberry-tray ' 'run blueman-applet ' \
       --replace-fail /usr/lib/xfce4/notifyd/xfce4-notifyd xfce4-notifyd \
       --replace-fail /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 polkit-gnome-authentication-agent-1 \
-      --replace-fail "run volctl " "run ohmychadwm-sound-icon " \
       --replace-fail 'to restore the config + recompile <<<\n      or:    kiro-skell   to just restore the config' \
         'to restore the config + recompile <<<'
 
@@ -360,6 +366,8 @@ stdenv.mkDerivation (finalAttrs: {
     done
     PATH="$HOME/.local/bin:$PATH"
     export PATH
+    # picom on NVIDIA stays black after waking from sleep
+    ohmychadwm-resume-redraw &
     exec "$HOME/.config/ohmychadwm/scripts/run.sh"
     SCRIPT
     chmod 755 $out/bin/exec-ohmychadwm
@@ -397,7 +405,8 @@ stdenv.mkDerivation (finalAttrs: {
     mkdir -p $out/libexec/ohmychadwm
     ln -s ${xfce4-notifyd}/lib/xfce4/notifyd/xfce4-notifyd \
       ${polkit_gnome}/libexec/polkit-gnome-authentication-agent-1 $out/libexec/ohmychadwm/
-    # pasystray keeps its own logo instead of the speaker when it starts before there is a sound output
+    # pasystray keeps its own logo instead of the speaker when it starts before there is a sound output. run.sh waits for that
+    # itself since 2026-12-30; this stays for the copies in people's home folders that call it
     cat > $out/libexec/ohmychadwm/ohmychadwm-sound-icon <<'EOF'
     #!${runtimeShell}
     # at most 15 seconds, for a computer without sound
@@ -410,6 +419,7 @@ stdenv.mkDerivation (finalAttrs: {
     exec pasystray
     EOF
     chmod +x $out/libexec/ohmychadwm/ohmychadwm-sound-icon
+    install -Dm755 -t $out/libexec/ohmychadwm usr/bin/ohmychadwm-resume-redraw
     wrapProgram $out/bin/exec-ohmychadwm \
       --prefix PATH : ${lib.makeBinPath runtimeDeps}:$out/bin:$out/libexec/ohmychadwm
 
