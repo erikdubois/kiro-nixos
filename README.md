@@ -7,9 +7,37 @@ The packages and modules an installed Kiro-NixOS updates from. Your system finds
 
 [![Kiro-NixOS: the Kiro desktop on NixOS](https://img.youtube.com/vi/ZIYRQvEonIU/hqdefault.jpg)](https://youtu.be/ZIYRQvEonIU)
 
-**Kiro-NixOS Premium (6:32):** 230 looks, one click each, on Xfce with three screens: looks for every season, the panel, the dock and the wallpapers.
+**Kiro-NixOS Premium (6:32):** 230 looks, one click each. The video shows them on Xfce with three screens: looks for every season, the panel, the dock and the wallpapers. They change Ohmychadwm too.
 
 [![Kiro-NixOS Premium: 230 one-click looks on NixOS with Xfce](https://img.youtube.com/vi/EUti8WPN10s/hqdefault.jpg)](https://youtu.be/EUti8WPN10s)
+
+## One click changes both desktops
+
+Kiro-NixOS Premium comes with the [Kiro-NixOS ISO](https://ko-fi.com/s/5b3d7b0d3e): Ctrl + Alt + H opens it from your first login. Pick a look, and theme, icons, mouse pointer, bar and wallpaper change together, in
+Ohmychadwm and in Xfce. Click a picture to see it large.
+
+| Ohmychadwm | Xfce |
+|---|---|
+| [![Ember Forest, Ohmychadwm](https://kiroproject.be/assets/kiro-nixos/looks/omc-ember-forest.webp)](https://kiroproject.be/assets/kiro-nixos/looks/omc-ember-forest.webp)<br>Ember Forest, Ohmychadwm | [![Ember Forest, Xfce](https://kiroproject.be/assets/kiro-nixos/looks/xfce-ember-forest.webp)](https://kiroproject.be/assets/kiro-nixos/looks/xfce-ember-forest.webp)<br>Ember Forest, Xfce |
+| [![Peacock Swirl, Ohmychadwm](https://kiroproject.be/assets/kiro-nixos/looks/omc-peacock.webp)](https://kiroproject.be/assets/kiro-nixos/looks/omc-peacock.webp)<br>Peacock Swirl, Ohmychadwm | [![Peacock Swirl, Xfce](https://kiroproject.be/assets/kiro-nixos/looks/xfce-peacock.webp)](https://kiroproject.be/assets/kiro-nixos/looks/xfce-peacock.webp)<br>Peacock Swirl, Xfce |
+| [![Emerald House, Ohmychadwm](https://kiroproject.be/assets/kiro-nixos/looks/omc-emerald.webp)](https://kiroproject.be/assets/kiro-nixos/looks/omc-emerald.webp)<br>Emerald House, Ohmychadwm | [![Emerald House, Xfce](https://kiroproject.be/assets/kiro-nixos/looks/xfce-emerald.webp)](https://kiroproject.be/assets/kiro-nixos/looks/xfce-emerald.webp)<br>Emerald House, Xfce |
+
+<details>
+<summary><b>See 13 more looks</b></summary>
+
+| | |
+|---|---|
+| [![Tokyo Sunset, Ohmychadwm](https://kiroproject.be/assets/kiro-nixos/looks/omc-tokyo-sunset.webp)](https://kiroproject.be/assets/kiro-nixos/looks/omc-tokyo-sunset.webp)<br>Tokyo Sunset, Ohmychadwm | [![Blue Lake, Ohmychadwm](https://kiroproject.be/assets/kiro-nixos/looks/omc-blue-lake.webp)](https://kiroproject.be/assets/kiro-nixos/looks/omc-blue-lake.webp)<br>Blue Lake, Ohmychadwm |
+| [![Venom, Ohmychadwm](https://kiroproject.be/assets/kiro-nixos/looks/omc-venom.webp)](https://kiroproject.be/assets/kiro-nixos/looks/omc-venom.webp)<br>Venom, Ohmychadwm | [![Green Terraces, Xfce](https://kiroproject.be/assets/kiro-nixos/looks/xfce-green-terraces.webp)](https://kiroproject.be/assets/kiro-nixos/looks/xfce-green-terraces.webp)<br>Green Terraces, Xfce |
+| [![Violet Drift, Ohmychadwm](https://kiroproject.be/assets/kiro-nixos/looks/omc-violet-drift.webp)](https://kiroproject.be/assets/kiro-nixos/looks/omc-violet-drift.webp)<br>Violet Drift, Ohmychadwm | [![Blue Citadel, Xfce](https://kiroproject.be/assets/kiro-nixos/looks/xfce-blue-citadel.webp)](https://kiroproject.be/assets/kiro-nixos/looks/xfce-blue-citadel.webp)<br>Blue Citadel, Xfce |
+| [![Gruvbox Ember, Ohmychadwm](https://kiroproject.be/assets/kiro-nixos/looks/omc-gruvbox-ember.webp)](https://kiroproject.be/assets/kiro-nixos/looks/omc-gruvbox-ember.webp)<br>Gruvbox Ember, Ohmychadwm | [![Rose Lake, Xfce](https://kiroproject.be/assets/kiro-nixos/looks/xfce-rose-lake.webp)](https://kiroproject.be/assets/kiro-nixos/looks/xfce-rose-lake.webp)<br>Rose Lake, Xfce |
+| [![Night Owl, Ohmychadwm](https://kiroproject.be/assets/kiro-nixos/looks/omc-night-owl.webp)](https://kiroproject.be/assets/kiro-nixos/looks/omc-night-owl.webp)<br>Night Owl, Ohmychadwm | [![Dracula Raven, Xfce](https://kiroproject.be/assets/kiro-nixos/looks/xfce-dracula-raven.webp)](https://kiroproject.be/assets/kiro-nixos/looks/xfce-dracula-raven.webp)<br>Dracula Raven, Xfce |
+| [![Silver Pagodas, Ohmychadwm](https://kiroproject.be/assets/kiro-nixos/looks/omc-silver-pagodas.webp)](https://kiroproject.be/assets/kiro-nixos/looks/omc-silver-pagodas.webp)<br>Silver Pagodas, Ohmychadwm | [![Ice Crystals, Xfce](https://kiroproject.be/assets/kiro-nixos/looks/xfce-winter-ice-crystals.webp)](https://kiroproject.be/assets/kiro-nixos/looks/xfce-winter-ice-crystals.webp)<br>Ice Crystals, Xfce |
+| [![Polar Planet, Ohmychadwm](https://kiroproject.be/assets/kiro-nixos/looks/omc-winter-polar-planet.webp)](https://kiroproject.be/assets/kiro-nixos/looks/omc-winter-polar-planet.webp)<br>Polar Planet, Ohmychadwm |  |
+
+</details>
+
+## Every day
 
 - **Update Kiro and NixOS:** `kiro-nixos-update`, or Update in the Ohmychadwm menu.
 - **Go back to the version before:** `rollback`, or pick an older version in the boot menu.

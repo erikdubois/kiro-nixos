@@ -3,6 +3,7 @@
 ## 2026.12.31
 
 **What Changed**
+- **README: 19 pictures of the looks** of Kiro-NixOS Premium, three of them on both desktops side by side. They are on our website, so an update of your system does not download them.
 - **Ctrl+Alt+H in Ohmychadwm opens Kiro-NixOS Premium**, from the first login of every new user. The app added the key itself, but only once it
   had been opened. Xfce already had it.
 - **Newer Ohmychadwm (30 December),** for new users:
@@ -23,6 +24,7 @@
   border, which also makes a new picture. Tested with Xonotic on Intel and on NVIDIA's own driver, with and without the patch.
 
 **Files Modified**
+- `README.md`
 - `pkgs/ohmychadwm/package.nix`, `pkgs/ohmychadwm/nixos-menu.sh`
 - New: `pkgs/ohmychadwm/fastcompmgr-border.patch`
 
